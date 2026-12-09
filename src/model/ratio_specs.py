@@ -128,10 +128,11 @@ SPECS = [
     RatioSpec("cash_coverage_months", "Cash coverage", "months",
               "cash_and_equivalents / (total_operating_expenditure / 12)", "norm_band", "financial_health",
               "cash_and_equivalents", "total_operating_expenditure", 12, "months",
-              "Cash coverage of operating costs", norm_low=1.0, norm_high=3.0,
+              "Cash coverage of operating costs", norm_low=1.0, norm_high=None,
               norm_source=C71 + ", 'Cash / cost coverage ratio (excl. unspent conditional grants)' "
-                                "(1-3 months). Provisional: public data cannot exclude unspent grants or "
-                                "non-cash expenses, so coverage is understated",
+                                "(1-3 months; read as a minimum of 1 month, so holding more than 3 months "
+                                "is not penalised). Provisional: public data cannot exclude unspent grants "
+                                "or non-cash expenses",
               provisional=True),
     RatioSpec("uifw_pct_opex", "UIFW expenditure as % of operating expenditure", "% of opex",
               "uifw_expenditure / total_operating_expenditure x 100", "lower_better", "financial_health",

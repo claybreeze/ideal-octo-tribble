@@ -31,6 +31,7 @@ export function unitKind(unit) {
   if (u.includes('day')) return 'days';
   if (u.includes('month')) return 'months';
   if (u === 'r' || u.startsWith('r/') || u.startsWith('r ') || u.startsWith('rand') || u.startsWith('zar')) return 'rands';
+  if (u.includes('per km') || u.startsWith('/km')) return 'per_km2';
   if (u.includes('km')) return 'km2';
   if (u === 'people' || u === 'persons' || u === 'count' || u === 'households') return 'count';
   return 'other';
@@ -45,6 +46,7 @@ export function fmtValue(v, unit) {
     case 'days': return `${fmtNumber(v, 0)} days`;
     case 'months': return `${fmtNumber(v, 1)} months`;
     case 'km2': return `${fmtNumber(v, v < 100 ? 1 : 0)} km²`;
+    case 'per_km2': return `${fmtNumber(v, v < 100 ? 1 : 0)} /km²`;
     case 'count': return fmtNumber(v, 0);
     case 'other': return `${fmtNumber(v, Math.abs(v) < 100 ? 2 : 0)} ${unit}`;
     default: return fmtNumber(v, Math.abs(v) < 100 ? 2 : 0);

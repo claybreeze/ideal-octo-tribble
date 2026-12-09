@@ -42,8 +42,8 @@ Direction: `higher_better`, `lower_better`, `norm_band` (Treasury band) or `cont
 | grant_dependency | transfers and subsidies / total operating revenue × 100 | % | context | none |
 | debtor_days | consumer debtors (gross) / (property rates + service charges) × 365 | days | norm_band | ≤30 days, Circular 71 "Net debtors days". Provisional: circular nets off the impairment provision, we use gross, so days are overstated |
 | creditor_days | trade creditors / (opex − employee costs − councillor remuneration) × 365 | days | norm_band | ≤30 days, Circular 71 "Creditors payment period". Provisional: wording and the credit-purchases base should be confirmed against the circular text |
-| cash_coverage_months | cash and equivalents / (total operating expenditure / 12) | months | norm_band | 1–3 months, Circular 71 "Cash / cost coverage". Provisional: cannot exclude unspent conditional grants or non-cash costs, so coverage is understated |
-| uifw_pct_opex | UIFW expenditure / total operating expenditure × 100 | % | lower_better | none statutory. Red flag at ≥1% is **provisional** |
+| cash_coverage_months | cash and equivalents / (total operating expenditure / 12) | months | norm_band | 1–3 months, Circular 71 "Cash / cost coverage" — applied as a minimum of 1 month only: holding more than 3 months is not penalised (penalising strong liquidity would be stricter than the norm's intent). Provisional: cannot exclude unspent conditional grants or non-cash costs |
+| uifw_pct_opex | UIFW expenditure / total operating expenditure × 100 | % | lower_better | none statutory. Peer comparison only — no fixed red-flag line (see note below) |
 | pct_piped_water, pct_flush_toilet, pct_refuse_weekly, pct_electricity | Stats SA Census 2022 | % | context | none |
 
 Norms are never made stricter than the circular: one-sided norms (≤30 days, ≥8%) only count the side the circular names. The Circular 71 wording of the employee-cost, debtor-days and creditor-days norms should be confirmed against the original document before external publication (only the 8% and 1–3 months norms could be corroborated from a secondary source during the build).
@@ -62,7 +62,6 @@ Computed only among valid peers in the same group, and only where at least 5 val
 |---|---|---|---|
 | peer_outlier_high / low | \|robust z\| ≥ 2 (not for demand or service-access context ratios) | \|robust z\| | Yes (the threshold is conventional, not statutory) |
 | outside_treasury_norm | norm_gap > 0 | norm_gap (ratio's unit; compare within a ratio, not across) | Same as the norm (see table) |
-| red_flag: UIFW | UIFW ≥ 1% of opex | multiple of the 1% level | Yes |
 | red_flag: audit opinion | latest opinion (not later than the model year) is adverse or disclaimer | fixed 3.0 | No (AGSA fact) |
 
 Messages are plain English and state the value, the peer median and the threshold used, e.g. "Employee costs per resident stands at R2,140, 2.6× the peer median of R820 (robust z = +2.4; provisional peer-outlier threshold |z| ≥ 2). Employee cost is a staffing proxy: there is no public headcount data." A flag is a prompt to investigate, not a finding.
@@ -72,7 +71,7 @@ Messages are plain English and state the value, the peer median and the threshol
 1. *Asserted weights*: there are no weights and no composite index.
 2. *"Not applicable" = full marks / "not provided" = 50%*: missing input is `missing_input`, excluded from peer statistics and shown as "no data".
 3. *Thresholds stricter than Treasury*: norms are only those of Circular 71, one-sided where the circular is one-sided; anything else is labelled provisional.
-4. *Missing SA red flags*: UIFW and audit opinion are flags. Consumer debtor days are included. Eskom and water-board arrears are not yet in the data (limitation).
+4. *Missing SA red flags*: UIFW is benchmarked against peers and adverse/disclaimer audit opinions are red flags. Consumer debtor days are included. Eskom and water-board arrears are not yet in the data (limitation).
 5. *Cliff-effect bands*: percentile, z and norm gap are continuous; tests check continuity.
 6. *No validation*: not solved in Phase 0 (see limitations); flags are labelled provisional until back-tested against audit outcomes.
 7. *Reporting burden*: only public National Treasury and Stats SA data is used.
@@ -85,5 +84,6 @@ Messages are plain English and state the value, the peer median and the threshol
 - Per-km² ratios penalise large sparse areas by construction; read them next to density.
 - UIFW: a municipality with no UIFW row is `missing_input`, not zero. If the data layer omits zeros, UIFW will show many missing values.
 - Ratios depend on mSCOA item mappings in the data layer; the 2023 item restructure is the largest risk to comparability across years.
-- Peer outlier and UIFW thresholds are provisional; peer-group cut-offs (15-member split floor, 8-member minimum) are design choices, not statutory.
+- UIFW basis unconfirmed: on real data the Treasury `uifwexp` cube gives a peer median of ~17% of opex (max >180%), consistent with many municipalities reporting cumulative closing balances rather than amounts incurred in the year; the cube does not state which. A fixed red-flag % was therefore removed (it flagged ~85% of municipalities); UIFW is judged against peers only until the basis is confirmed.
+- Peer outlier thresholds are provisional; peer-group cut-offs (15-member split floor, 8-member minimum) are design choices, not statutory.
 - Not back-tested against audit outcomes or financial distress.

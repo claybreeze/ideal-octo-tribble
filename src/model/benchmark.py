@@ -78,10 +78,11 @@ def _wide(muni_a: pd.DataFrame, financials: pd.DataFrame, year: int) -> pd.DataF
     f["_y"] = _year_of(f["financial_year_end"])
     f = f[(f["_y"] == year) & f["metric"].isin(FIN_METRICS)].copy()
     f["value_rands"] = pd.to_numeric(f["value_rands"], errors="coerce")
-    if "amount_type" in f.columns:  # prefer audited actuals when several amount types are supplied
-        aud = f[f["amount_type"].astype(str).str.upper().eq("AUDA")]
-        if not aud.empty:
-            f = aud
+    if "amount_type" in f.columns:
+        # Prefer audited actuals per (municipality, metric) when several amount types exist, but keep
+        # metrics whose source has no amount-type dimension at all (e.g. UIFW, amount_type 'n/a').
+        f["_aud"] = f["amount_type"].astype(str).str.upper().eq("AUDA")
+        f = f.sort_values("_aud", kind="stable")
     f = f.drop_duplicates(["demarcation_code", "metric"], keep="last")
     w = f.pivot(index="demarcation_code", columns="metric", values="value_rands")
     for m in FIN_METRICS:
@@ -219,15 +220,11 @@ def _flags(entities, ratios, valid, peer_stats, scores, audit, yr) -> pd.DataFra
                    f"{note}")
             out.append((r.demarcation_code, r.ratio_id, "outside_treasury_norm", float(r.norm_gap), msg,
                         bool(spec.provisional)))
-    # UIFW red flag
-    uf = valid[valid["ratio_id"] == "uifw_pct_opex"]
-    spec = SPEC_BY_ID["uifw_pct_opex"]
-    for code, v in zip(uf["demarcation_code"], uf["value"]):
-        if v >= UIFW_PCT_OPEX_THRESHOLD:
-            out.append((code, "uifw_pct_opex", "red_flag", float(v / UIFW_PCT_OPEX_THRESHOLD),
-                        f"Unauthorised, irregular, fruitless and wasteful expenditure is {v:,.1f}% of operating "
-                        f"expenditure, at or above the provisional red-flag level of "
-                        f"{UIFW_PCT_OPEX_THRESHOLD:g}% (severity = multiple of that level).", True))
+    # UIFW: no fixed red-flag threshold. On real data the Treasury uifwexp cube gives a peer median of
+    # ~17% of opex (max >180%), consistent with many municipalities reporting cumulative closing balances
+    # rather than amounts incurred in the year; the cube does not say which. A fixed % line would flag
+    # ~85% of municipalities and is not defensible, so UIFW is judged only relative to peers (peer-outlier
+    # logic above) until the basis is confirmed. UIFW_PCT_OPEX_THRESHOLD is retained but unused.
     # audit opinion red flag (latest opinion in or before the model year)
     if audit is not None and len(audit):
         a = audit.copy()
