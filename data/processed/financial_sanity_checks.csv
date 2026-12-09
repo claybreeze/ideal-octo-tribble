@@ -1,0 +1,8 @@
+check,code,year,status,detail
+bergrivier_opex_hundreds_of_millions,WC013,2023,pass,"opex=457,863,393 expected 100,000,000..1,000,000,000"
+bergrivier_opex_hundreds_of_millions,WC013,2024,pass,"opex=518,904,975 expected 100,000,000..1,000,000,000"
+bergrivier_opex_hundreds_of_millions,WC013,2025,pass,"opex=659,642,353 expected 100,000,000..1,000,000,000"
+cape_town_opex_tens_of_billions,CPT,2023,pass,"opex=52,445,477,103 expected 10,000,000,000..100,000,000,000"
+cape_town_opex_tens_of_billions,CPT,2024,pass,"opex=58,313,923,784 expected 10,000,000,000..100,000,000,000"
+cape_town_opex_tens_of_billions,CPT,2025,pass,"opex=63,938,772,101 expected 10,000,000,000..100,000,000,000"
+opex_to_revenue_ratio_extreme,NW381,2024,WARN,opex/revenue=24.53

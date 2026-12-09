@@ -1,0 +1,897 @@
+demarcation_code,name,dataset,field,issue,detail
+CPT,Cape Town,financials,trade_creditors_total FY2023,negative_reported,source reported -26927427.0; treated as missing
+CPT,Cape Town,financials,trade_creditors_total FY2024,negative_reported,source reported -37653540.0; treated as missing
+CPT,Cape Town,financials,trade_creditors_total FY2025,negative_reported,source reported -44803692.0; treated as missing
+DC1,West Coast,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC1,West Coast,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC1,West Coast,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC1,West Coast,financials,trade_creditors_total FY2025,zero_reported,source reported 0.0; treated as missing
+DC10,Sarah Baartman,financials,consumer_debtors_total FY2024,zero_reported,source reported 0.0; treated as missing
+DC10,Sarah Baartman,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC10,Sarah Baartman,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC10,Sarah Baartman,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC10,Sarah Baartman,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC10,Sarah Baartman,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC10,Sarah Baartman,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC10,Sarah Baartman,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+DC10,Sarah Baartman,financials,trade_creditors_total FY2025,zero_reported,source reported 0.0; treated as missing
+DC12,Amathole,financials,capital_expenditure FY2025,missing,no row in source cube
+DC12,Amathole,financials,cash_and_equivalents FY2025,missing,no row in source cube
+DC12,Amathole,financials,councillor_remuneration FY2025,missing,no row in source cube
+DC12,Amathole,financials,employee_related_costs FY2025,missing,no row in source cube
+DC12,Amathole,financials,ppe_carrying_value FY2025,missing,no row in source cube
+DC12,Amathole,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC12,Amathole,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC12,Amathole,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC12,Amathole,financials,repairs_and_maintenance FY2025,missing,no row in source cube
+DC12,Amathole,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC12,Amathole,financials,total_operating_expenditure FY2025,missing,no row in source cube
+DC12,Amathole,financials,total_operating_revenue FY2025,missing,no row in source cube
+DC12,Amathole,financials,transfers_and_subsidies_revenue FY2025,missing,no row in source cube
+DC13,Chris Hani,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC13,Chris Hani,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC13,Chris Hani,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC14,Joe Gqabi,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC14,Joe Gqabi,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC14,Joe Gqabi,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC15,O R Tambo,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC15,O R Tambo,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC15,O R Tambo,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC16,Xhariep,financials,capital_expenditure FY2025,missing,no row in source cube
+DC16,Xhariep,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC16,Xhariep,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC16,Xhariep,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC16,Xhariep,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC16,Xhariep,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC16,Xhariep,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC18,Lejweleputswa,financials,consumer_debtors_total FY2025,zero_reported,source reported 0.0; treated as missing
+DC18,Lejweleputswa,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC18,Lejweleputswa,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC18,Lejweleputswa,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC18,Lejweleputswa,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC18,Lejweleputswa,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC18,Lejweleputswa,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC19,Thabo Mofutsanyana,financials,capital_expenditure FY2025,missing,no row in source cube
+DC19,Thabo Mofutsanyana,financials,ppe_carrying_value FY2023,negative_reported,source reported -859569.0; treated as missing
+DC19,Thabo Mofutsanyana,financials,ppe_carrying_value FY2024,negative_reported,source reported -877273.0; treated as missing
+DC19,Thabo Mofutsanyana,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC19,Thabo Mofutsanyana,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC19,Thabo Mofutsanyana,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC19,Thabo Mofutsanyana,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+DC19,Thabo Mofutsanyana,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+DC19,Thabo Mofutsanyana,financials,repairs_and_maintenance FY2025,missing,no row in source cube
+DC19,Thabo Mofutsanyana,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC19,Thabo Mofutsanyana,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC19,Thabo Mofutsanyana,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC2,Cape Winelands DM,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC2,Cape Winelands DM,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC2,Cape Winelands DM,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC2,Cape Winelands DM,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC2,Cape Winelands DM,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC2,Cape Winelands DM,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC2,Cape Winelands DM,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+DC20,Fezile Dabi,financials,consumer_debtors_total FY2023,zero_reported,source reported 0.0; treated as missing
+DC20,Fezile Dabi,financials,consumer_debtors_total FY2024,zero_reported,source reported 0.0; treated as missing
+DC20,Fezile Dabi,financials,consumer_debtors_total FY2025,zero_reported,source reported 0.0; treated as missing
+DC20,Fezile Dabi,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC20,Fezile Dabi,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC20,Fezile Dabi,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC20,Fezile Dabi,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC20,Fezile Dabi,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC20,Fezile Dabi,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC21,Ugu,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC21,Ugu,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC21,Ugu,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC22,uMgungundlovu,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC22,uMgungundlovu,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC22,uMgungundlovu,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC23,Uthukela,financials,capital_expenditure FY2023,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+DC23,Uthukela,financials,capital_expenditure FY2024,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+DC23,Uthukela,financials,capital_expenditure FY2025,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+DC23,Uthukela,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC23,Uthukela,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC23,Uthukela,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC24,Umzinyathi,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC24,Umzinyathi,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC24,Umzinyathi,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC25,Amajuba,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC25,Amajuba,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC25,Amajuba,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC26,Zululand,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC26,Zululand,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC26,Zululand,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC27,Umkhanyakude,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC27,Umkhanyakude,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC27,Umkhanyakude,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC27,Umkhanyakude,financials,trade_creditors_total FY2023,missing,no row in source cube
+DC27,Umkhanyakude,financials,trade_creditors_total FY2024,missing,no row in source cube
+DC28,King Cetshwayo,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC28,King Cetshwayo,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC28,King Cetshwayo,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC29,iLembe,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC29,iLembe,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC29,iLembe,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC3,Overberg,financials,capital_expenditure FY2023,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+DC3,Overberg,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC3,Overberg,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC3,Overberg,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC3,Overberg,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+DC30,Gert Sibande,financials,consumer_debtors_total FY2023,zero_reported,source reported 0.0; treated as missing
+DC30,Gert Sibande,financials,consumer_debtors_total FY2024,zero_reported,source reported 0.0; treated as missing
+DC30,Gert Sibande,financials,consumer_debtors_total FY2025,zero_reported,source reported 0.0; treated as missing
+DC30,Gert Sibande,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC30,Gert Sibande,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC30,Gert Sibande,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC31,Nkangala,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC31,Nkangala,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC31,Nkangala,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC31,Nkangala,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC31,Nkangala,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC31,Nkangala,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC31,Nkangala,financials,trade_creditors_total FY2023,zero_reported,source reported 0.0; treated as missing
+DC31,Nkangala,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+DC31,Nkangala,financials,trade_creditors_total FY2025,zero_reported,source reported 0.0; treated as missing
+DC32,Ehlanzeni,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC32,Ehlanzeni,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC32,Ehlanzeni,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC32,Ehlanzeni,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC32,Ehlanzeni,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC32,Ehlanzeni,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC33,Mopani,financials,consumer_debtors_total FY2023,zero_reported,source reported 0.0; treated as missing
+DC33,Mopani,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC33,Mopani,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC33,Mopani,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC34,Vhembe,financials,consumer_debtors_total FY2025,zero_reported,source reported 0.0; treated as missing
+DC34,Vhembe,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC34,Vhembe,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC34,Vhembe,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC35,Capricorn,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC35,Capricorn,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC35,Capricorn,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC36,Waterberg,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC36,Waterberg,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC36,Waterberg,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC36,Waterberg,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+DC36,Waterberg,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+DC36,Waterberg,financials,repairs_and_maintenance FY2025,missing,no row in source cube
+DC36,Waterberg,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC36,Waterberg,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC36,Waterberg,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC36,Waterberg,financials,trade_creditors_total FY2023,negative_reported,source reported -1000.0; treated as missing
+DC37,Bojanala Platinum,financials,capital_expenditure FY2023,missing,no row in source cube
+DC37,Bojanala Platinum,financials,cash_and_equivalents FY2023,missing,no row in source cube
+DC37,Bojanala Platinum,financials,consumer_debtors_total FY2023,missing,no row in source cube
+DC37,Bojanala Platinum,financials,consumer_debtors_total FY2024,zero_reported,source reported 0.0; treated as missing
+DC37,Bojanala Platinum,financials,consumer_debtors_total FY2025,missing,no row in source cube
+DC37,Bojanala Platinum,financials,councillor_remuneration FY2023,missing,no row in source cube
+DC37,Bojanala Platinum,financials,employee_related_costs FY2023,missing,no row in source cube
+DC37,Bojanala Platinum,financials,ppe_carrying_value FY2023,missing,no row in source cube
+DC37,Bojanala Platinum,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC37,Bojanala Platinum,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC37,Bojanala Platinum,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC37,Bojanala Platinum,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+DC37,Bojanala Platinum,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC37,Bojanala Platinum,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC37,Bojanala Platinum,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC37,Bojanala Platinum,financials,total_operating_expenditure FY2023,missing,no row in source cube
+DC37,Bojanala Platinum,financials,total_operating_revenue FY2023,missing,no row in source cube
+DC37,Bojanala Platinum,financials,trade_creditors_total FY2023,missing,no row in source cube
+DC37,Bojanala Platinum,financials,trade_creditors_total FY2024,missing,no row in source cube
+DC37,Bojanala Platinum,financials,trade_creditors_total FY2025,missing,no row in source cube
+DC37,Bojanala Platinum,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+DC38,Ngaka Modiri Molema,financials,consumer_debtors_total FY2023,missing,no row in source cube
+DC38,Ngaka Modiri Molema,financials,consumer_debtors_total FY2024,negative_reported,source reported -3180.0; treated as missing
+DC38,Ngaka Modiri Molema,financials,consumer_debtors_total FY2025,negative_reported,source reported -3180.0; treated as missing
+DC38,Ngaka Modiri Molema,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC38,Ngaka Modiri Molema,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC38,Ngaka Modiri Molema,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC39,Dr Ruth Segomotsi Mompati,financials,capital_expenditure FY2023,missing,no row in source cube
+DC39,Dr Ruth Segomotsi Mompati,financials,cash_and_equivalents FY2023,missing,no row in source cube
+DC39,Dr Ruth Segomotsi Mompati,financials,councillor_remuneration FY2023,missing,no row in source cube
+DC39,Dr Ruth Segomotsi Mompati,financials,employee_related_costs FY2023,missing,no row in source cube
+DC39,Dr Ruth Segomotsi Mompati,financials,ppe_carrying_value FY2023,missing,no row in source cube
+DC39,Dr Ruth Segomotsi Mompati,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC39,Dr Ruth Segomotsi Mompati,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC39,Dr Ruth Segomotsi Mompati,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC39,Dr Ruth Segomotsi Mompati,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+DC39,Dr Ruth Segomotsi Mompati,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC39,Dr Ruth Segomotsi Mompati,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC39,Dr Ruth Segomotsi Mompati,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC39,Dr Ruth Segomotsi Mompati,financials,total_operating_expenditure FY2023,missing,no row in source cube
+DC39,Dr Ruth Segomotsi Mompati,financials,total_operating_revenue FY2023,missing,no row in source cube
+DC39,Dr Ruth Segomotsi Mompati,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+DC4,Garden Route,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC4,Garden Route,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC4,Garden Route,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC4,Garden Route,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC4,Garden Route,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC40,Dr Kenneth Kaunda,financials,consumer_debtors_total FY2023,zero_reported,source reported 0.0; treated as missing
+DC40,Dr Kenneth Kaunda,financials,consumer_debtors_total FY2024,zero_reported,source reported 0.0; treated as missing
+DC40,Dr Kenneth Kaunda,financials,consumer_debtors_total FY2025,zero_reported,source reported 0.0; treated as missing
+DC40,Dr Kenneth Kaunda,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC40,Dr Kenneth Kaunda,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC40,Dr Kenneth Kaunda,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC40,Dr Kenneth Kaunda,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC40,Dr Kenneth Kaunda,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC40,Dr Kenneth Kaunda,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC40,Dr Kenneth Kaunda,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+DC42,Sedibeng,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC42,Sedibeng,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC42,Sedibeng,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC42,Sedibeng,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC42,Sedibeng,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC42,Sedibeng,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC43,Harry Gwala,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC43,Harry Gwala,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC43,Harry Gwala,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC44,Alfred Nzo,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC44,Alfred Nzo,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC44,Alfred Nzo,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC45,John Taolo Gaetsewe,financials,capital_expenditure FY2025,missing,no row in source cube
+DC45,John Taolo Gaetsewe,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC45,John Taolo Gaetsewe,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC45,John Taolo Gaetsewe,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC45,John Taolo Gaetsewe,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+DC45,John Taolo Gaetsewe,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC45,John Taolo Gaetsewe,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC45,John Taolo Gaetsewe,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC47,Sekhukhune,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC47,Sekhukhune,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC47,Sekhukhune,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC48,West Rand,financials,consumer_debtors_total FY2025,zero_reported,source reported 0.0; treated as missing
+DC48,West Rand,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC48,West Rand,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC48,West Rand,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC5,Central Karoo,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC5,Central Karoo,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC5,Central Karoo,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC5,Central Karoo,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC5,Central Karoo,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC5,Central Karoo,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC6,Namakwa,financials,consumer_debtors_total FY2024,missing,no row in source cube
+DC6,Namakwa,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC6,Namakwa,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC6,Namakwa,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC6,Namakwa,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC6,Namakwa,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC6,Namakwa,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC6,Namakwa,financials,trade_creditors_total FY2023,zero_reported,source reported 0.0; treated as missing
+DC6,Namakwa,financials,trade_creditors_total FY2024,missing,no row in source cube
+DC6,Namakwa,financials,trade_creditors_total FY2025,zero_reported,source reported 0.0; treated as missing
+DC7,Pixley Ka Seme (NC),financials,property_rates_revenue FY2023,missing,no row in source cube
+DC7,Pixley Ka Seme (NC),financials,property_rates_revenue FY2024,missing,no row in source cube
+DC7,Pixley Ka Seme (NC),financials,property_rates_revenue FY2025,missing,no row in source cube
+DC7,Pixley Ka Seme (NC),financials,service_charges_revenue FY2023,missing,no row in source cube
+DC7,Pixley Ka Seme (NC),financials,service_charges_revenue FY2024,missing,no row in source cube
+DC7,Pixley Ka Seme (NC),financials,service_charges_revenue FY2025,missing,no row in source cube
+DC8,Z F Mgcawu,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC8,Z F Mgcawu,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC8,Z F Mgcawu,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC8,Z F Mgcawu,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC8,Z F Mgcawu,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC8,Z F Mgcawu,financials,service_charges_revenue FY2025,missing,no row in source cube
+DC8,Z F Mgcawu,financials,trade_creditors_total FY2023,zero_reported,source reported 0.0; treated as missing
+DC9,Frances Baard,financials,property_rates_revenue FY2023,missing,no row in source cube
+DC9,Frances Baard,financials,property_rates_revenue FY2024,missing,no row in source cube
+DC9,Frances Baard,financials,property_rates_revenue FY2025,missing,no row in source cube
+DC9,Frances Baard,financials,service_charges_revenue FY2023,missing,no row in source cube
+DC9,Frances Baard,financials,service_charges_revenue FY2024,missing,no row in source cube
+DC9,Frances Baard,financials,service_charges_revenue FY2025,missing,no row in source cube
+EC102,Blue Crane Route,financials,capital_expenditure FY2023,missing,no row in source cube
+EC102,Blue Crane Route,financials,cash_and_equivalents FY2023,missing,no row in source cube
+EC102,Blue Crane Route,financials,councillor_remuneration FY2023,missing,no row in source cube
+EC102,Blue Crane Route,financials,employee_related_costs FY2023,missing,no row in source cube
+EC102,Blue Crane Route,financials,ppe_carrying_value FY2023,missing,no row in source cube
+EC102,Blue Crane Route,financials,property_rates_revenue FY2023,missing,no row in source cube
+EC102,Blue Crane Route,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+EC102,Blue Crane Route,financials,service_charges_revenue FY2023,missing,no row in source cube
+EC102,Blue Crane Route,financials,total_operating_expenditure FY2023,missing,no row in source cube
+EC102,Blue Crane Route,financials,total_operating_revenue FY2023,missing,no row in source cube
+EC102,Blue Crane Route,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+EC104,Makana,financials,capital_expenditure FY2025,missing,no row in source cube
+EC104,Makana,financials,cash_and_equivalents FY2025,missing,no row in source cube
+EC104,Makana,financials,consumer_debtors_total FY2023,missing,no row in source cube
+EC104,Makana,financials,consumer_debtors_total FY2025,missing,no row in source cube
+EC104,Makana,financials,councillor_remuneration FY2025,missing,no row in source cube
+EC104,Makana,financials,employee_related_costs FY2025,missing,no row in source cube
+EC104,Makana,financials,ppe_carrying_value FY2025,missing,no row in source cube
+EC104,Makana,financials,property_rates_revenue FY2025,missing,no row in source cube
+EC104,Makana,financials,repairs_and_maintenance FY2025,missing,no row in source cube
+EC104,Makana,financials,service_charges_revenue FY2025,missing,no row in source cube
+EC104,Makana,financials,total_operating_expenditure FY2025,missing,no row in source cube
+EC104,Makana,financials,total_operating_revenue FY2025,missing,no row in source cube
+EC104,Makana,financials,trade_creditors_total FY2023,missing,no row in source cube
+EC104,Makana,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+EC104,Makana,financials,trade_creditors_total FY2025,missing,no row in source cube
+EC104,Makana,financials,transfers_and_subsidies_revenue FY2025,missing,no row in source cube
+EC106,Sundays River Valley,financials,capital_expenditure FY2024,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+EC106,Sundays River Valley,financials,consumer_debtors_total FY2025,missing,no row in source cube
+EC109,Kou-Kamma,financials,capital_expenditure FY2024,missing,no row in source cube
+EC109,Kou-Kamma,financials,cash_and_equivalents FY2024,missing,no row in source cube
+EC109,Kou-Kamma,financials,consumer_debtors_total FY2023,missing,no row in source cube
+EC109,Kou-Kamma,financials,consumer_debtors_total FY2024,missing,no row in source cube
+EC109,Kou-Kamma,financials,councillor_remuneration FY2024,missing,no row in source cube
+EC109,Kou-Kamma,financials,employee_related_costs FY2024,missing,no row in source cube
+EC109,Kou-Kamma,financials,ppe_carrying_value FY2024,missing,no row in source cube
+EC109,Kou-Kamma,financials,property_rates_revenue FY2024,missing,no row in source cube
+EC109,Kou-Kamma,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+EC109,Kou-Kamma,financials,service_charges_revenue FY2024,missing,no row in source cube
+EC109,Kou-Kamma,financials,total_operating_expenditure FY2024,missing,no row in source cube
+EC109,Kou-Kamma,financials,total_operating_revenue FY2024,missing,no row in source cube
+EC109,Kou-Kamma,financials,trade_creditors_total FY2023,missing,no row in source cube
+EC109,Kou-Kamma,financials,trade_creditors_total FY2024,missing,no row in source cube
+EC109,Kou-Kamma,financials,trade_creditors_total FY2025,missing,no row in source cube
+EC109,Kou-Kamma,financials,transfers_and_subsidies_revenue FY2024,missing,no row in source cube
+EC122,Mnquma,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+EC122,Mnquma,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+EC122,Mnquma,financials,repairs_and_maintenance FY2025,missing,no row in source cube
+EC135,Vuyisile Mini,financials,trade_creditors_total FY2024,negative_reported,source reported -1256735.0; treated as missing
+EC135,Vuyisile Mini,financials,trade_creditors_total FY2025,negative_reported,source reported -4484027.0; treated as missing
+EC141,Elundini,financials,consumer_debtors_total FY2023,missing,no row in source cube
+EC141,Elundini,financials,consumer_debtors_total FY2024,missing,no row in source cube
+EC141,Elundini,financials,trade_creditors_total FY2023,missing,no row in source cube
+EC142,Senqu,financials,consumer_debtors_total FY2025,missing,no row in source cube
+EC142,Senqu,financials,trade_creditors_total FY2024,missing,no row in source cube
+EC142,Senqu,financials,trade_creditors_total FY2025,missing,no row in source cube
+EC153,Ngquza Hills,financials,consumer_debtors_total FY2023,zero_reported,source reported 0.0; treated as missing
+EC153,Ngquza Hills,financials,consumer_debtors_total FY2024,zero_reported,source reported 0.0; treated as missing
+EC153,Ngquza Hills,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+EC154,Port St Johns,financials,trade_creditors_total FY2023,negative_reported,source reported -4892603.0; treated as missing
+EC156,Kumkani Mhlontlo,financials,capital_expenditure FY2023,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+EC441,Matatiele,financials,trade_creditors_total FY2023,negative_reported,source reported -25000.0; treated as missing
+EC441,Matatiele,financials,trade_creditors_total FY2025,zero_reported,source reported 0.0; treated as missing
+EC442,Umzimvubu,financials,trade_creditors_total FY2023,missing,no row in source cube
+ETH,eThekwini,financials,consumer_debtors_total FY2023,missing,no row in source cube
+ETH,eThekwini,financials,consumer_debtors_total FY2024,missing,no row in source cube
+ETH,eThekwini,financials,consumer_debtors_total FY2025,missing,no row in source cube
+ETH,eThekwini,financials,trade_creditors_total FY2023,missing,no row in source cube
+FS162,Kopanong,financials,capital_expenditure FY2023,missing,no row in source cube
+FS162,Kopanong,financials,cash_and_equivalents FY2023,missing,no row in source cube
+FS162,Kopanong,financials,consumer_debtors_total FY2023,missing,no row in source cube
+FS162,Kopanong,financials,councillor_remuneration FY2023,missing,no row in source cube
+FS162,Kopanong,financials,employee_related_costs FY2023,missing,no row in source cube
+FS162,Kopanong,financials,ppe_carrying_value FY2023,missing,no row in source cube
+FS162,Kopanong,financials,property_rates_revenue FY2023,missing,no row in source cube
+FS162,Kopanong,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+FS162,Kopanong,financials,service_charges_revenue FY2023,missing,no row in source cube
+FS162,Kopanong,financials,total_operating_expenditure FY2023,missing,no row in source cube
+FS162,Kopanong,financials,total_operating_revenue FY2023,missing,no row in source cube
+FS162,Kopanong,financials,trade_creditors_total FY2023,missing,no row in source cube
+FS162,Kopanong,financials,trade_creditors_total FY2024,missing,no row in source cube
+FS162,Kopanong,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+FS163,Mohokare,financials,capital_expenditure FY2023,missing,no row in source cube
+FS163,Mohokare,financials,cash_and_equivalents FY2023,missing,no row in source cube
+FS163,Mohokare,financials,consumer_debtors_total FY2023,zero_reported,source reported 0.0; treated as missing
+FS163,Mohokare,financials,councillor_remuneration FY2023,missing,no row in source cube
+FS163,Mohokare,financials,employee_related_costs FY2023,missing,no row in source cube
+FS163,Mohokare,financials,ppe_carrying_value FY2023,missing,no row in source cube
+FS163,Mohokare,financials,property_rates_revenue FY2023,missing,no row in source cube
+FS163,Mohokare,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+FS163,Mohokare,financials,service_charges_revenue FY2023,missing,no row in source cube
+FS163,Mohokare,financials,total_operating_expenditure FY2023,missing,no row in source cube
+FS163,Mohokare,financials,total_operating_revenue FY2023,missing,no row in source cube
+FS163,Mohokare,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+FS163,Mohokare,financials,trade_creditors_total FY2025,zero_reported,source reported 0.0; treated as missing
+FS163,Mohokare,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+FS181,Masilonyana,financials,capital_expenditure FY2024,missing,no row in source cube
+FS181,Masilonyana,financials,cash_and_equivalents FY2024,missing,no row in source cube
+FS181,Masilonyana,financials,consumer_debtors_total FY2023,missing,no row in source cube
+FS181,Masilonyana,financials,consumer_debtors_total FY2024,missing,no row in source cube
+FS181,Masilonyana,financials,councillor_remuneration FY2023,missing,no row in source cube
+FS181,Masilonyana,financials,councillor_remuneration FY2024,missing,no row in source cube
+FS181,Masilonyana,financials,employee_related_costs FY2023,missing,no row in source cube
+FS181,Masilonyana,financials,employee_related_costs FY2024,missing,no row in source cube
+FS181,Masilonyana,financials,ppe_carrying_value FY2024,missing,no row in source cube
+FS181,Masilonyana,financials,property_rates_revenue FY2024,missing,no row in source cube
+FS181,Masilonyana,financials,repairs_and_maintenance FY2023,negative_reported,source reported -381865.0; treated as missing
+FS181,Masilonyana,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+FS181,Masilonyana,financials,service_charges_revenue FY2024,missing,no row in source cube
+FS181,Masilonyana,financials,total_operating_expenditure FY2024,missing,no row in source cube
+FS181,Masilonyana,financials,total_operating_revenue FY2024,missing,no row in source cube
+FS181,Masilonyana,financials,trade_creditors_total FY2023,missing,no row in source cube
+FS181,Masilonyana,financials,trade_creditors_total FY2024,missing,no row in source cube
+FS181,Masilonyana,financials,transfers_and_subsidies_revenue FY2024,missing,no row in source cube
+FS182,Tokologo,financials,consumer_debtors_total FY2023,missing,no row in source cube
+FS182,Tokologo,financials,consumer_debtors_total FY2024,missing,no row in source cube
+FS182,Tokologo,financials,trade_creditors_total FY2023,missing,no row in source cube
+FS182,Tokologo,financials,trade_creditors_total FY2024,missing,no row in source cube
+FS185,Nala,audit_opinions,audit_opinion FY2025,outstanding,audit outcome not yet published
+FS185,Nala,financials,capital_expenditure FY2023,missing,no row in source cube
+FS185,Nala,financials,capital_expenditure FY2024,missing,no row in source cube
+FS185,Nala,financials,capital_expenditure FY2025,missing,no row in source cube
+FS185,Nala,financials,cash_and_equivalents FY2023,missing,no row in source cube
+FS185,Nala,financials,cash_and_equivalents FY2024,missing,no row in source cube
+FS185,Nala,financials,consumer_debtors_total FY2023,missing,no row in source cube
+FS185,Nala,financials,councillor_remuneration FY2023,missing,no row in source cube
+FS185,Nala,financials,councillor_remuneration FY2024,missing,no row in source cube
+FS185,Nala,financials,councillor_remuneration FY2025,missing,no row in source cube
+FS185,Nala,financials,employee_related_costs FY2023,missing,no row in source cube
+FS185,Nala,financials,employee_related_costs FY2024,missing,no row in source cube
+FS185,Nala,financials,employee_related_costs FY2025,negative_reported,source reported -163808.0; treated as missing
+FS185,Nala,financials,ppe_carrying_value FY2023,missing,no row in source cube
+FS185,Nala,financials,ppe_carrying_value FY2024,missing,no row in source cube
+FS185,Nala,financials,ppe_carrying_value FY2025,negative_reported,source reported -48892766.0; treated as missing
+FS185,Nala,financials,property_rates_revenue FY2023,missing,no row in source cube
+FS185,Nala,financials,property_rates_revenue FY2024,missing,no row in source cube
+FS185,Nala,financials,property_rates_revenue FY2025,missing,no row in source cube
+FS185,Nala,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+FS185,Nala,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+FS185,Nala,financials,repairs_and_maintenance FY2025,negative_reported,source reported -8017602.0; treated as missing
+FS185,Nala,financials,service_charges_revenue FY2023,missing,no row in source cube
+FS185,Nala,financials,service_charges_revenue FY2024,missing,no row in source cube
+FS185,Nala,financials,total_operating_expenditure FY2023,missing,no row in source cube
+FS185,Nala,financials,total_operating_expenditure FY2024,missing,no row in source cube
+FS185,Nala,financials,total_operating_revenue FY2023,missing,no row in source cube
+FS185,Nala,financials,total_operating_revenue FY2024,missing,no row in source cube
+FS185,Nala,financials,total_operating_revenue FY2025,negative_reported,source reported -5070826.0; treated as missing
+FS185,Nala,financials,trade_creditors_total FY2023,missing,no row in source cube
+FS185,Nala,financials,trade_creditors_total FY2024,missing,no row in source cube
+FS185,Nala,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+FS185,Nala,financials,transfers_and_subsidies_revenue FY2024,missing,no row in source cube
+FS191,Setsoto,financials,consumer_debtors_total FY2024,missing,no row in source cube
+FS191,Setsoto,financials,consumer_debtors_total FY2025,missing,no row in source cube
+FS191,Setsoto,financials,trade_creditors_total FY2024,missing,no row in source cube
+FS191,Setsoto,financials,trade_creditors_total FY2025,missing,no row in source cube
+FS192,Dihlabeng,audit_opinions,audit_opinion FY2023,outstanding,audit outcome not yet published
+FS193,Nketoana,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+FS194,Maluti-a-Phofung,audit_opinions,audit_opinion FY2023,outstanding,audit outcome not yet published
+FS194,Maluti-a-Phofung,audit_opinions,audit_opinion FY2025,outstanding,audit outcome not yet published
+FS194,Maluti-a-Phofung,financials,capital_expenditure FY2023,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+FS194,Maluti-a-Phofung,financials,consumer_debtors_total FY2024,missing,no row in source cube
+FS194,Maluti-a-Phofung,financials,consumer_debtors_total FY2025,missing,no row in source cube
+FS194,Maluti-a-Phofung,financials,trade_creditors_total FY2024,missing,no row in source cube
+FS194,Maluti-a-Phofung,financials,trade_creditors_total FY2025,missing,no row in source cube
+FS195,Phumelela,financials,repairs_and_maintenance FY2024,negative_reported,source reported -607226.0; treated as missing
+FS196,Mantsopa,financials,capital_expenditure FY2024,missing,no row in source cube
+FS196,Mantsopa,financials,capital_expenditure FY2025,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+FS196,Mantsopa,financials,cash_and_equivalents FY2024,missing,no row in source cube
+FS196,Mantsopa,financials,consumer_debtors_total FY2023,zero_reported,source reported 0.0; treated as missing
+FS196,Mantsopa,financials,consumer_debtors_total FY2024,missing,no row in source cube
+FS196,Mantsopa,financials,councillor_remuneration FY2024,missing,no row in source cube
+FS196,Mantsopa,financials,employee_related_costs FY2024,missing,no row in source cube
+FS196,Mantsopa,financials,ppe_carrying_value FY2024,missing,no row in source cube
+FS196,Mantsopa,financials,property_rates_revenue FY2024,missing,no row in source cube
+FS196,Mantsopa,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+FS196,Mantsopa,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+FS196,Mantsopa,financials,service_charges_revenue FY2024,missing,no row in source cube
+FS196,Mantsopa,financials,total_operating_expenditure FY2024,missing,no row in source cube
+FS196,Mantsopa,financials,total_operating_revenue FY2024,missing,no row in source cube
+FS196,Mantsopa,financials,trade_creditors_total FY2024,missing,no row in source cube
+FS196,Mantsopa,financials,transfers_and_subsidies_revenue FY2024,missing,no row in source cube
+FS201,Moqhaka,audit_opinions,audit_opinion FY2023,outstanding,audit outcome not yet published
+FS205,Mafube,audit_opinions,audit_opinion FY2023,outstanding,audit outcome not yet published
+FS205,Mafube,financials,capital_expenditure FY2023,missing,no row in source cube
+FS205,Mafube,financials,capital_expenditure FY2024,missing,no row in source cube
+FS205,Mafube,financials,cash_and_equivalents FY2023,missing,no row in source cube
+FS205,Mafube,financials,cash_and_equivalents FY2024,missing,no row in source cube
+FS205,Mafube,financials,consumer_debtors_total FY2023,missing,no row in source cube
+FS205,Mafube,financials,consumer_debtors_total FY2024,missing,no row in source cube
+FS205,Mafube,financials,consumer_debtors_total FY2025,missing,no row in source cube
+FS205,Mafube,financials,councillor_remuneration FY2023,missing,no row in source cube
+FS205,Mafube,financials,councillor_remuneration FY2024,missing,no row in source cube
+FS205,Mafube,financials,employee_related_costs FY2023,missing,no row in source cube
+FS205,Mafube,financials,employee_related_costs FY2024,missing,no row in source cube
+FS205,Mafube,financials,ppe_carrying_value FY2023,missing,no row in source cube
+FS205,Mafube,financials,ppe_carrying_value FY2024,missing,no row in source cube
+FS205,Mafube,financials,property_rates_revenue FY2023,missing,no row in source cube
+FS205,Mafube,financials,property_rates_revenue FY2024,missing,no row in source cube
+FS205,Mafube,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+FS205,Mafube,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+FS205,Mafube,financials,service_charges_revenue FY2023,missing,no row in source cube
+FS205,Mafube,financials,service_charges_revenue FY2024,missing,no row in source cube
+FS205,Mafube,financials,total_operating_expenditure FY2023,missing,no row in source cube
+FS205,Mafube,financials,total_operating_expenditure FY2024,missing,no row in source cube
+FS205,Mafube,financials,total_operating_revenue FY2023,missing,no row in source cube
+FS205,Mafube,financials,total_operating_revenue FY2024,missing,no row in source cube
+FS205,Mafube,financials,trade_creditors_total FY2024,missing,no row in source cube
+FS205,Mafube,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+FS205,Mafube,financials,transfers_and_subsidies_revenue FY2024,missing,no row in source cube
+GT423,Lesedi,financials,trade_creditors_total FY2025,zero_reported,source reported 0.0; treated as missing
+GT481,Mogale City,financials,ppe_carrying_value FY2024,negative_reported,source reported -6053911795.0; treated as missing
+GT481,Mogale City,financials,ppe_carrying_value FY2025,negative_reported,source reported -5976509484.0; treated as missing
+JHB,City of Johannesburg,financials,capital_expenditure FY2024,missing,no row in source cube
+JHB,City of Johannesburg,financials,capital_expenditure FY2025,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+JHB,City of Johannesburg,financials,consumer_debtors_total FY2023,missing,no row in source cube
+JHB,City of Johannesburg,financials,consumer_debtors_total FY2024,missing,no row in source cube
+JHB,City of Johannesburg,financials,consumer_debtors_total FY2025,missing,no row in source cube
+JHB,City of Johannesburg,financials,trade_creditors_total FY2023,missing,no row in source cube
+JHB,City of Johannesburg,financials,trade_creditors_total FY2024,missing,no row in source cube
+JHB,City of Johannesburg,financials,trade_creditors_total FY2025,missing,no row in source cube
+KZN212,Umdoni,financials,trade_creditors_total FY2025,zero_reported,source reported 0.0; treated as missing
+KZN213,Umzumbe,financials,service_charges_revenue FY2023,missing,no row in source cube
+KZN213,Umzumbe,financials,service_charges_revenue FY2024,missing,no row in source cube
+KZN213,Umzumbe,financials,service_charges_revenue FY2025,missing,no row in source cube
+KZN214,uMuziwabantu,financials,capital_expenditure FY2025,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+KZN214,uMuziwabantu,financials,consumer_debtors_total FY2024,missing,no row in source cube
+KZN214,uMuziwabantu,financials,trade_creditors_total FY2024,missing,no row in source cube
+KZN216,Ray Nkonyeni,financials,trade_creditors_total FY2024,negative_reported,source reported -946539.0; treated as missing
+KZN222,uMngeni,financials,trade_creditors_total FY2023,zero_reported,source reported 0.0; treated as missing
+KZN222,uMngeni,financials,trade_creditors_total FY2025,negative_reported,source reported -109834078.0; treated as missing
+KZN224,Impendle,financials,consumer_debtors_total FY2023,missing,no row in source cube
+KZN224,Impendle,financials,trade_creditors_total FY2023,missing,no row in source cube
+KZN224,Impendle,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+KZN225,Msunduzi,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+KZN225,Msunduzi,financials,repairs_and_maintenance FY2025,missing,no row in source cube
+KZN227,Richmond,financials,trade_creditors_total FY2023,zero_reported,source reported 0.0; treated as missing
+KZN227,Richmond,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+KZN237,Inkosi Langalibalele,financials,capital_expenditure FY2025,missing,no row in source cube
+KZN237,Inkosi Langalibalele,financials,cash_and_equivalents FY2025,missing,no row in source cube
+KZN237,Inkosi Langalibalele,financials,councillor_remuneration FY2025,missing,no row in source cube
+KZN237,Inkosi Langalibalele,financials,employee_related_costs FY2025,missing,no row in source cube
+KZN237,Inkosi Langalibalele,financials,ppe_carrying_value FY2025,missing,no row in source cube
+KZN237,Inkosi Langalibalele,financials,property_rates_revenue FY2025,missing,no row in source cube
+KZN237,Inkosi Langalibalele,financials,repairs_and_maintenance FY2025,missing,no row in source cube
+KZN237,Inkosi Langalibalele,financials,service_charges_revenue FY2025,missing,no row in source cube
+KZN237,Inkosi Langalibalele,financials,total_operating_expenditure FY2025,missing,no row in source cube
+KZN237,Inkosi Langalibalele,financials,total_operating_revenue FY2025,missing,no row in source cube
+KZN237,Inkosi Langalibalele,financials,trade_creditors_total FY2023,zero_reported,source reported 0.0; treated as missing
+KZN237,Inkosi Langalibalele,financials,transfers_and_subsidies_revenue FY2025,missing,no row in source cube
+KZN241,Endumeni,financials,trade_creditors_total FY2023,zero_reported,source reported 0.0; treated as missing
+KZN242,Nquthu,financials,capital_expenditure FY2023,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+KZN242,Nquthu,financials,capital_expenditure FY2024,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+KZN242,Nquthu,financials,capital_expenditure FY2025,missing,no row in source cube
+KZN242,Nquthu,financials,trade_creditors_total FY2023,missing,no row in source cube
+KZN254,Dannhauser,financials,trade_creditors_total FY2023,zero_reported,source reported 0.0; treated as missing
+KZN254,Dannhauser,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+KZN254,Dannhauser,financials,trade_creditors_total FY2025,zero_reported,source reported 0.0; treated as missing
+KZN262,uPhongolo,financials,trade_creditors_total FY2024,missing,no row in source cube
+KZN271,Umhlabuyalingana,financials,trade_creditors_total FY2024,missing,no row in source cube
+KZN272,Jozini,financials,trade_creditors_total FY2024,missing,no row in source cube
+KZN276,Hlabisa Big Five,financials,trade_creditors_total FY2024,missing,no row in source cube
+KZN433,Greater Kokstad,financials,trade_creditors_total FY2025,zero_reported,source reported 0.0; treated as missing
+KZN434,Johannes Phumani Phungula,financials,trade_creditors_total FY2023,negative_reported,source reported -1137.0; treated as missing
+KZN435,Umzimkhulu,financials,trade_creditors_total FY2023,zero_reported,source reported 0.0; treated as missing
+LIM345,Collins Chabane,financials,consumer_debtors_total FY2025,missing,no row in source cube
+LIM345,Collins Chabane,financials,trade_creditors_total FY2025,missing,no row in source cube
+LIM361,Thabazimbi,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+LIM361,Thabazimbi,financials,trade_creditors_total FY2025,zero_reported,source reported 0.0; treated as missing
+LIM366,Bela Bela,financials,consumer_debtors_total FY2025,zero_reported,source reported 0.0; treated as missing
+LIM368,Modimolle-Mookgopong,financials,capital_expenditure FY2023,missing,no row in source cube
+LIM368,Modimolle-Mookgopong,financials,cash_and_equivalents FY2023,missing,no row in source cube
+LIM368,Modimolle-Mookgopong,financials,consumer_debtors_total FY2023,missing,no row in source cube
+LIM368,Modimolle-Mookgopong,financials,councillor_remuneration FY2023,missing,no row in source cube
+LIM368,Modimolle-Mookgopong,financials,employee_related_costs FY2023,missing,no row in source cube
+LIM368,Modimolle-Mookgopong,financials,ppe_carrying_value FY2023,missing,no row in source cube
+LIM368,Modimolle-Mookgopong,financials,property_rates_revenue FY2023,missing,no row in source cube
+LIM368,Modimolle-Mookgopong,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+LIM368,Modimolle-Mookgopong,financials,service_charges_revenue FY2023,missing,no row in source cube
+LIM368,Modimolle-Mookgopong,financials,total_operating_expenditure FY2023,missing,no row in source cube
+LIM368,Modimolle-Mookgopong,financials,total_operating_revenue FY2023,missing,no row in source cube
+LIM368,Modimolle-Mookgopong,financials,trade_creditors_total FY2023,missing,no row in source cube
+LIM368,Modimolle-Mookgopong,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+LIM471,Ephraim Mogale,financials,consumer_debtors_total FY2023,zero_reported,source reported 0.0; treated as missing
+LIM472,Elias Motsoaledi,financials,trade_creditors_total FY2023,zero_reported,source reported 0.0; treated as missing
+LIM472,Elias Motsoaledi,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+LIM473,Makhuduthamaga,financials,consumer_debtors_total FY2024,negative_reported,source reported -3723431.0; treated as missing
+LIM476,Tubatse Fetakgomo,financials,consumer_debtors_total FY2023,zero_reported,source reported 0.0; treated as missing
+LIM476,Tubatse Fetakgomo,financials,trade_creditors_total FY2023,missing,no row in source cube
+MP301,Albert Luthuli,financials,consumer_debtors_total FY2023,missing,no row in source cube
+MP301,Albert Luthuli,financials,trade_creditors_total FY2023,zero_reported,source reported 0.0; treated as missing
+MP301,Albert Luthuli,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+MP303,Mkhondo,financials,trade_creditors_total FY2023,zero_reported,source reported 0.0; treated as missing
+MP303,Mkhondo,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+MP307,Govan Mbeki,financials,consumer_debtors_total FY2023,missing,no row in source cube
+MP307,Govan Mbeki,financials,trade_creditors_total FY2023,missing,no row in source cube
+MP311,Victor Khanye,financials,consumer_debtors_total FY2024,missing,no row in source cube
+MP311,Victor Khanye,financials,consumer_debtors_total FY2025,missing,no row in source cube
+MP311,Victor Khanye,financials,trade_creditors_total FY2024,missing,no row in source cube
+MP311,Victor Khanye,financials,trade_creditors_total FY2025,missing,no row in source cube
+MP312,Emalahleni (MP),financials,capital_expenditure FY2024,missing,no row in source cube
+MP312,Emalahleni (MP),financials,cash_and_equivalents FY2024,missing,no row in source cube
+MP312,Emalahleni (MP),financials,consumer_debtors_total FY2024,missing,no row in source cube
+MP312,Emalahleni (MP),financials,councillor_remuneration FY2024,missing,no row in source cube
+MP312,Emalahleni (MP),financials,employee_related_costs FY2024,missing,no row in source cube
+MP312,Emalahleni (MP),financials,ppe_carrying_value FY2024,missing,no row in source cube
+MP312,Emalahleni (MP),financials,property_rates_revenue FY2024,missing,no row in source cube
+MP312,Emalahleni (MP),financials,repairs_and_maintenance FY2024,missing,no row in source cube
+MP312,Emalahleni (MP),financials,service_charges_revenue FY2024,missing,no row in source cube
+MP312,Emalahleni (MP),financials,total_operating_expenditure FY2024,missing,no row in source cube
+MP312,Emalahleni (MP),financials,total_operating_revenue FY2024,missing,no row in source cube
+MP312,Emalahleni (MP),financials,trade_creditors_total FY2024,missing,no row in source cube
+MP312,Emalahleni (MP),financials,transfers_and_subsidies_revenue FY2024,missing,no row in source cube
+MP313,Steve Tshwete,financials,trade_creditors_total FY2023,missing,no row in source cube
+MP314,Emakhazeni,financials,trade_creditors_total FY2024,missing,no row in source cube
+MP315,Thembisile Hani,financials,capital_expenditure FY2024,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+MP315,Thembisile Hani,financials,trade_creditors_total FY2025,zero_reported,source reported 0.0; treated as missing
+MP316,Dr J.S. Moroka,financials,capital_expenditure FY2023,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+MP316,Dr J.S. Moroka,financials,consumer_debtors_total FY2023,zero_reported,source reported 0.0; treated as missing
+MP324,Nkomazi,financials,trade_creditors_total FY2025,missing,no row in source cube
+NC061,Richtersveld,financials,consumer_debtors_total FY2025,missing,no row in source cube
+NC061,Richtersveld,financials,trade_creditors_total FY2025,missing,no row in source cube
+NC064,Kamiesberg,financials,consumer_debtors_total FY2024,missing,no row in source cube
+NC064,Kamiesberg,financials,trade_creditors_total FY2025,zero_reported,source reported 0.0; treated as missing
+NC066,Karoo Hoogland,financials,trade_creditors_total FY2025,missing,no row in source cube
+NC071,Ubuntu,financials,trade_creditors_total FY2024,missing,no row in source cube
+NC072,Umsobomvu,financials,capital_expenditure FY2023,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+NC072,Umsobomvu,financials,consumer_debtors_total FY2023,missing,no row in source cube
+NC072,Umsobomvu,financials,trade_creditors_total FY2023,missing,no row in source cube
+NC072,Umsobomvu,financials,trade_creditors_total FY2024,missing,no row in source cube
+NC073,Emthanjeni,financials,capital_expenditure FY2023,missing,no row in source cube
+NC073,Emthanjeni,financials,cash_and_equivalents FY2023,missing,no row in source cube
+NC073,Emthanjeni,financials,councillor_remuneration FY2023,missing,no row in source cube
+NC073,Emthanjeni,financials,employee_related_costs FY2023,missing,no row in source cube
+NC073,Emthanjeni,financials,ppe_carrying_value FY2023,missing,no row in source cube
+NC073,Emthanjeni,financials,property_rates_revenue FY2023,missing,no row in source cube
+NC073,Emthanjeni,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+NC073,Emthanjeni,financials,service_charges_revenue FY2023,missing,no row in source cube
+NC073,Emthanjeni,financials,total_operating_expenditure FY2023,missing,no row in source cube
+NC073,Emthanjeni,financials,total_operating_revenue FY2023,missing,no row in source cube
+NC073,Emthanjeni,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+NC074,Kareeberg,audit_opinions,audit_opinion FY2023,outstanding,audit outcome not yet published
+NC074,Kareeberg,financials,capital_expenditure FY2023,missing,no row in source cube
+NC074,Kareeberg,financials,capital_expenditure FY2024,missing,no row in source cube
+NC074,Kareeberg,financials,capital_expenditure FY2025,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+NC074,Kareeberg,financials,cash_and_equivalents FY2023,missing,no row in source cube
+NC074,Kareeberg,financials,cash_and_equivalents FY2024,missing,no row in source cube
+NC074,Kareeberg,financials,consumer_debtors_total FY2023,missing,no row in source cube
+NC074,Kareeberg,financials,consumer_debtors_total FY2024,missing,no row in source cube
+NC074,Kareeberg,financials,councillor_remuneration FY2023,missing,no row in source cube
+NC074,Kareeberg,financials,councillor_remuneration FY2024,missing,no row in source cube
+NC074,Kareeberg,financials,employee_related_costs FY2023,missing,no row in source cube
+NC074,Kareeberg,financials,employee_related_costs FY2024,missing,no row in source cube
+NC074,Kareeberg,financials,ppe_carrying_value FY2023,missing,no row in source cube
+NC074,Kareeberg,financials,ppe_carrying_value FY2024,missing,no row in source cube
+NC074,Kareeberg,financials,property_rates_revenue FY2023,missing,no row in source cube
+NC074,Kareeberg,financials,property_rates_revenue FY2024,missing,no row in source cube
+NC074,Kareeberg,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+NC074,Kareeberg,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+NC074,Kareeberg,financials,service_charges_revenue FY2023,missing,no row in source cube
+NC074,Kareeberg,financials,service_charges_revenue FY2024,missing,no row in source cube
+NC074,Kareeberg,financials,total_operating_expenditure FY2023,missing,no row in source cube
+NC074,Kareeberg,financials,total_operating_expenditure FY2024,missing,no row in source cube
+NC074,Kareeberg,financials,total_operating_revenue FY2023,missing,no row in source cube
+NC074,Kareeberg,financials,total_operating_revenue FY2024,missing,no row in source cube
+NC074,Kareeberg,financials,trade_creditors_total FY2023,missing,no row in source cube
+NC074,Kareeberg,financials,trade_creditors_total FY2024,missing,no row in source cube
+NC074,Kareeberg,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+NC074,Kareeberg,financials,transfers_and_subsidies_revenue FY2024,missing,no row in source cube
+NC075,Renosterberg,financials,capital_expenditure FY2025,missing,no row in source cube
+NC076,Thembelihle,financials,capital_expenditure FY2023,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+NC076,Thembelihle,financials,consumer_debtors_total FY2024,missing,no row in source cube
+NC076,Thembelihle,financials,trade_creditors_total FY2024,missing,no row in source cube
+NC077,Siyathemba,financials,consumer_debtors_total FY2024,missing,no row in source cube
+NC077,Siyathemba,financials,consumer_debtors_total FY2025,missing,no row in source cube
+NC077,Siyathemba,financials,trade_creditors_total FY2024,missing,no row in source cube
+NC077,Siyathemba,financials,trade_creditors_total FY2025,missing,no row in source cube
+NC078,Siyancuma,financials,consumer_debtors_total FY2024,missing,no row in source cube
+NC078,Siyancuma,financials,consumer_debtors_total FY2025,missing,no row in source cube
+NC078,Siyancuma,financials,trade_creditors_total FY2025,missing,no row in source cube
+NC082,!Kai! Garib,audit_opinions,audit_opinion FY2023,outstanding,audit outcome not yet published
+NC082,!Kai! Garib,financials,capital_expenditure FY2023,missing,no row in source cube
+NC082,!Kai! Garib,financials,cash_and_equivalents FY2023,missing,no row in source cube
+NC082,!Kai! Garib,financials,consumer_debtors_total FY2024,missing,no row in source cube
+NC082,!Kai! Garib,financials,councillor_remuneration FY2023,missing,no row in source cube
+NC082,!Kai! Garib,financials,councillor_remuneration FY2024,missing,no row in source cube
+NC082,!Kai! Garib,financials,employee_related_costs FY2023,missing,no row in source cube
+NC082,!Kai! Garib,financials,employee_related_costs FY2024,missing,no row in source cube
+NC082,!Kai! Garib,financials,ppe_carrying_value FY2023,missing,no row in source cube
+NC082,!Kai! Garib,financials,property_rates_revenue FY2023,missing,no row in source cube
+NC082,!Kai! Garib,financials,property_rates_revenue FY2024,missing,no row in source cube
+NC082,!Kai! Garib,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+NC082,!Kai! Garib,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+NC082,!Kai! Garib,financials,repairs_and_maintenance FY2025,missing,no row in source cube
+NC082,!Kai! Garib,financials,service_charges_revenue FY2023,missing,no row in source cube
+NC082,!Kai! Garib,financials,service_charges_revenue FY2024,missing,no row in source cube
+NC082,!Kai! Garib,financials,total_operating_expenditure FY2023,missing,no row in source cube
+NC082,!Kai! Garib,financials,total_operating_expenditure FY2024,missing,no row in source cube
+NC082,!Kai! Garib,financials,total_operating_revenue FY2023,missing,no row in source cube
+NC082,!Kai! Garib,financials,total_operating_revenue FY2024,missing,no row in source cube
+NC082,!Kai! Garib,financials,trade_creditors_total FY2024,missing,no row in source cube
+NC082,!Kai! Garib,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+NC082,!Kai! Garib,financials,transfers_and_subsidies_revenue FY2024,missing,no row in source cube
+NC084,!Kheis,financials,capital_expenditure FY2025,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+NC084,!Kheis,financials,ppe_carrying_value FY2024,negative_reported,source reported -15855600.0; treated as missing
+NC085,Tsantsabane,financials,consumer_debtors_total FY2023,missing,no row in source cube
+NC085,Tsantsabane,financials,consumer_debtors_total FY2024,missing,no row in source cube
+NC085,Tsantsabane,financials,trade_creditors_total FY2023,missing,no row in source cube
+NC085,Tsantsabane,financials,trade_creditors_total FY2024,missing,no row in source cube
+NC086,Kgatelopele,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+NC086,Kgatelopele,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+NC091,Sol Plaatje,area,area_km2,mismatch_wikipedia,"mm_profile=3,149.73 km2 vs wikipedia=3,311.6 km2 (diff 4.9%)"
+NC092,Dikgatlong,financials,consumer_debtors_total FY2023,missing,no row in source cube
+NC092,Dikgatlong,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+NC092,Dikgatlong,financials,trade_creditors_total FY2023,missing,no row in source cube
+NC094,Phokwane,audit_opinions,audit_opinion FY2023,outstanding,audit outcome not yet published
+NC094,Phokwane,financials,capital_expenditure FY2024,missing,no row in source cube
+NC094,Phokwane,financials,cash_and_equivalents FY2024,missing,no row in source cube
+NC094,Phokwane,financials,councillor_remuneration FY2024,missing,no row in source cube
+NC094,Phokwane,financials,employee_related_costs FY2024,missing,no row in source cube
+NC094,Phokwane,financials,ppe_carrying_value FY2024,missing,no row in source cube
+NC094,Phokwane,financials,property_rates_revenue FY2024,missing,no row in source cube
+NC094,Phokwane,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+NC094,Phokwane,financials,service_charges_revenue FY2024,missing,no row in source cube
+NC094,Phokwane,financials,total_operating_expenditure FY2024,missing,no row in source cube
+NC094,Phokwane,financials,total_operating_revenue FY2024,missing,no row in source cube
+NC094,Phokwane,financials,trade_creditors_total FY2023,zero_reported,source reported 0.0; treated as missing
+NC094,Phokwane,financials,transfers_and_subsidies_revenue FY2024,missing,no row in source cube
+NC451,Joe Morolong,financials,ppe_carrying_value FY2023,negative_reported,source reported -5669950.0; treated as missing
+NC451,Joe Morolong,financials,trade_creditors_total FY2024,missing,no row in source cube
+NC453,Gamagara,financials,capital_expenditure FY2023,missing,no row in source cube
+NC453,Gamagara,financials,cash_and_equivalents FY2023,missing,no row in source cube
+NC453,Gamagara,financials,consumer_debtors_total FY2025,missing,no row in source cube
+NC453,Gamagara,financials,councillor_remuneration FY2023,missing,no row in source cube
+NC453,Gamagara,financials,employee_related_costs FY2023,missing,no row in source cube
+NC453,Gamagara,financials,ppe_carrying_value FY2023,missing,no row in source cube
+NC453,Gamagara,financials,property_rates_revenue FY2023,missing,no row in source cube
+NC453,Gamagara,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+NC453,Gamagara,financials,service_charges_revenue FY2023,missing,no row in source cube
+NC453,Gamagara,financials,total_operating_expenditure FY2023,missing,no row in source cube
+NC453,Gamagara,financials,total_operating_revenue FY2023,missing,no row in source cube
+NC453,Gamagara,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+NW371,Moretele,financials,consumer_debtors_total FY2023,missing,no row in source cube
+NW371,Moretele,financials,consumer_debtors_total FY2024,missing,no row in source cube
+NW371,Moretele,financials,trade_creditors_total FY2023,missing,no row in source cube
+NW371,Moretele,financials,trade_creditors_total FY2024,missing,no row in source cube
+NW373,Rustenburg,financials,consumer_debtors_total FY2023,missing,no row in source cube
+NW373,Rustenburg,financials,consumer_debtors_total FY2024,missing,no row in source cube
+NW373,Rustenburg,financials,trade_creditors_total FY2023,missing,no row in source cube
+NW373,Rustenburg,financials,trade_creditors_total FY2024,missing,no row in source cube
+NW374,Kgetlengrivier,financials,consumer_debtors_total FY2023,missing,no row in source cube
+NW374,Kgetlengrivier,financials,consumer_debtors_total FY2024,missing,no row in source cube
+NW374,Kgetlengrivier,financials,consumer_debtors_total FY2025,missing,no row in source cube
+NW374,Kgetlengrivier,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+NW374,Kgetlengrivier,financials,trade_creditors_total FY2023,missing,no row in source cube
+NW374,Kgetlengrivier,financials,trade_creditors_total FY2024,missing,no row in source cube
+NW381,Ratlou,financials,capital_expenditure FY2023,missing,no row in source cube
+NW381,Ratlou,financials,cash_and_equivalents FY2023,missing,no row in source cube
+NW381,Ratlou,financials,consumer_debtors_total FY2023,missing,no row in source cube
+NW381,Ratlou,financials,councillor_remuneration FY2023,missing,no row in source cube
+NW381,Ratlou,financials,employee_related_costs FY2023,missing,no row in source cube
+NW381,Ratlou,financials,ppe_carrying_value FY2023,missing,no row in source cube
+NW381,Ratlou,financials,property_rates_revenue FY2023,missing,no row in source cube
+NW381,Ratlou,financials,property_rates_revenue FY2024,missing,no row in source cube
+NW381,Ratlou,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+NW381,Ratlou,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+NW381,Ratlou,financials,service_charges_revenue FY2023,missing,no row in source cube
+NW381,Ratlou,financials,total_operating_expenditure FY2023,missing,no row in source cube
+NW381,Ratlou,financials,total_operating_revenue FY2023,missing,no row in source cube
+NW381,Ratlou,financials,total_operating_revenue FY2024,suspect_value,opex/revenue=24.53; revenue/expenditure/PPE look inconsistent (probable bad return); value retained
+NW381,Ratlou,financials,trade_creditors_total FY2023,missing,no row in source cube
+NW381,Ratlou,financials,trade_creditors_total FY2025,negative_reported,source reported -160144.0; treated as missing
+NW381,Ratlou,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+NW382,Tswaing,financials,capital_expenditure FY2023,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+NW383,Mafikeng,financials,consumer_debtors_total FY2023,missing,no row in source cube
+NW383,Mafikeng,financials,consumer_debtors_total FY2024,zero_reported,source reported 0.0; treated as missing
+NW383,Mafikeng,financials,trade_creditors_total FY2023,missing,no row in source cube
+NW383,Mafikeng,financials,trade_creditors_total FY2024,missing,no row in source cube
+NW384,Ditsobotla,audit_opinions,audit_opinion FY2023,outstanding,audit outcome not yet published
+NW384,Ditsobotla,financials,consumer_debtors_total FY2023,missing,no row in source cube
+NW384,Ditsobotla,financials,consumer_debtors_total FY2024,missing,no row in source cube
+NW384,Ditsobotla,financials,trade_creditors_total FY2023,missing,no row in source cube
+NW384,Ditsobotla,financials,trade_creditors_total FY2024,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,capital_expenditure FY2023,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,capital_expenditure FY2024,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,capital_expenditure FY2025,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,cash_and_equivalents FY2023,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,cash_and_equivalents FY2024,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,consumer_debtors_total FY2023,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,consumer_debtors_total FY2024,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,councillor_remuneration FY2023,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,councillor_remuneration FY2024,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,employee_related_costs FY2023,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,employee_related_costs FY2024,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,ppe_carrying_value FY2023,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,ppe_carrying_value FY2024,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,property_rates_revenue FY2023,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,property_rates_revenue FY2024,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,service_charges_revenue FY2023,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,service_charges_revenue FY2024,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,total_operating_expenditure FY2023,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,total_operating_expenditure FY2024,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,total_operating_revenue FY2023,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,total_operating_revenue FY2024,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,trade_creditors_total FY2023,negative_reported,source reported -30114037.0; treated as missing
+NW385,Ramotshere Moiloa,financials,trade_creditors_total FY2024,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+NW385,Ramotshere Moiloa,financials,transfers_and_subsidies_revenue FY2024,missing,no row in source cube
+NW392,Naledi (NW),financials,trade_creditors_total FY2023,missing,no row in source cube
+NW393,Mamusa,audit_opinions,audit_opinion FY2023,outstanding,audit outcome not yet published
+NW393,Mamusa,financials,capital_expenditure FY2023,missing,no row in source cube
+NW393,Mamusa,financials,cash_and_equivalents FY2023,missing,no row in source cube
+NW393,Mamusa,financials,consumer_debtors_total FY2023,missing,no row in source cube
+NW393,Mamusa,financials,councillor_remuneration FY2023,missing,no row in source cube
+NW393,Mamusa,financials,employee_related_costs FY2023,missing,no row in source cube
+NW393,Mamusa,financials,ppe_carrying_value FY2023,missing,no row in source cube
+NW393,Mamusa,financials,property_rates_revenue FY2023,missing,no row in source cube
+NW393,Mamusa,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+NW393,Mamusa,financials,service_charges_revenue FY2023,missing,no row in source cube
+NW393,Mamusa,financials,total_operating_expenditure FY2023,missing,no row in source cube
+NW393,Mamusa,financials,total_operating_revenue FY2023,missing,no row in source cube
+NW393,Mamusa,financials,trade_creditors_total FY2023,missing,no row in source cube
+NW393,Mamusa,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+NW394,Greater Taung,financials,capital_expenditure FY2024,missing,no row in source cube
+NW394,Greater Taung,financials,cash_and_equivalents FY2024,missing,no row in source cube
+NW394,Greater Taung,financials,consumer_debtors_total FY2023,missing,no row in source cube
+NW394,Greater Taung,financials,consumer_debtors_total FY2024,missing,no row in source cube
+NW394,Greater Taung,financials,consumer_debtors_total FY2025,missing,no row in source cube
+NW394,Greater Taung,financials,councillor_remuneration FY2024,missing,no row in source cube
+NW394,Greater Taung,financials,employee_related_costs FY2024,missing,no row in source cube
+NW394,Greater Taung,financials,ppe_carrying_value FY2024,missing,no row in source cube
+NW394,Greater Taung,financials,property_rates_revenue FY2024,missing,no row in source cube
+NW394,Greater Taung,financials,repairs_and_maintenance FY2024,missing,no row in source cube
+NW394,Greater Taung,financials,service_charges_revenue FY2024,missing,no row in source cube
+NW394,Greater Taung,financials,total_operating_expenditure FY2024,missing,no row in source cube
+NW394,Greater Taung,financials,total_operating_revenue FY2024,missing,no row in source cube
+NW394,Greater Taung,financials,trade_creditors_total FY2023,missing,no row in source cube
+NW394,Greater Taung,financials,trade_creditors_total FY2024,missing,no row in source cube
+NW394,Greater Taung,financials,trade_creditors_total FY2025,missing,no row in source cube
+NW394,Greater Taung,financials,transfers_and_subsidies_revenue FY2024,missing,no row in source cube
+NW396,Lekwa-Teemane,financials,consumer_debtors_total FY2023,missing,no row in source cube
+NW396,Lekwa-Teemane,financials,trade_creditors_total FY2023,missing,no row in source cube
+NW397,Kagisano-Molopo,financials,capital_expenditure FY2024,missing,no row in source cube
+NW397,Kagisano-Molopo,financials,cash_and_equivalents FY2024,missing,no row in source cube
+NW397,Kagisano-Molopo,financials,employee_related_costs FY2024,negative_reported,source reported -941164033.0; treated as missing
+NW397,Kagisano-Molopo,financials,ppe_carrying_value FY2024,negative_reported,source reported -1979798790.0; treated as missing
+NW397,Kagisano-Molopo,financials,property_rates_revenue FY2024,missing,no row in source cube
+NW397,Kagisano-Molopo,financials,property_rates_revenue FY2025,missing,no row in source cube
+NW397,Kagisano-Molopo,financials,service_charges_revenue FY2023,missing,no row in source cube
+NW397,Kagisano-Molopo,financials,service_charges_revenue FY2024,missing,no row in source cube
+NW397,Kagisano-Molopo,financials,service_charges_revenue FY2025,missing,no row in source cube
+NW397,Kagisano-Molopo,financials,total_operating_revenue FY2024,missing,no row in source cube
+NW397,Kagisano-Molopo,financials,transfers_and_subsidies_revenue FY2024,missing,no row in source cube
+NW404,Maquassi Hills,financials,capital_expenditure FY2024,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+NW405,J B Marks,financials,capital_expenditure FY2023,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+NW405,J B Marks,financials,consumer_debtors_total FY2023,missing,no row in source cube
+NW405,J B Marks,financials,consumer_debtors_total FY2024,missing,no row in source cube
+NW405,J B Marks,financials,trade_creditors_total FY2023,missing,no row in source cube
+NW405,J B Marks,financials,trade_creditors_total FY2024,missing,no row in source cube
+TSH,City of Tshwane,financials,consumer_debtors_total FY2023,missing,no row in source cube
+TSH,City of Tshwane,financials,trade_creditors_total FY2023,missing,no row in source cube
+TSH,City of Tshwane,financials,trade_creditors_total FY2024,negative_reported,source reported -15221782232.0; treated as missing
+WC011,Matzikama,financials,consumer_debtors_total FY2023,missing,no row in source cube
+WC011,Matzikama,financials,trade_creditors_total FY2023,missing,no row in source cube
+WC012,Cederberg,financials,trade_creditors_total FY2024,missing,no row in source cube
+WC013,Bergrivier,financials,capital_expenditure FY2023,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+WC013,Bergrivier,financials,capital_expenditure FY2024,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+WC013,Bergrivier,financials,trade_creditors_total FY2023,zero_reported,source reported 0.0; treated as missing
+WC022,Witzenberg,financials,capital_expenditure FY2023,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+WC023,Drakenstein,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+WC024,Stellenbosch,financials,consumer_debtors_total FY2024,missing,no row in source cube
+WC026,Langeberg,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+WC032,Overstrand,financials,capital_expenditure FY2023,missing,no row in source cube
+WC032,Overstrand,financials,capital_expenditure FY2024,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+WC032,Overstrand,financials,capital_expenditure FY2025,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+WC032,Overstrand,financials,cash_and_equivalents FY2023,missing,no row in source cube
+WC032,Overstrand,financials,consumer_debtors_total FY2023,missing,no row in source cube
+WC032,Overstrand,financials,councillor_remuneration FY2023,missing,no row in source cube
+WC032,Overstrand,financials,employee_related_costs FY2023,missing,no row in source cube
+WC032,Overstrand,financials,ppe_carrying_value FY2023,missing,no row in source cube
+WC032,Overstrand,financials,property_rates_revenue FY2023,missing,no row in source cube
+WC032,Overstrand,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+WC032,Overstrand,financials,service_charges_revenue FY2023,missing,no row in source cube
+WC032,Overstrand,financials,total_operating_expenditure FY2023,missing,no row in source cube
+WC032,Overstrand,financials,total_operating_revenue FY2023,missing,no row in source cube
+WC032,Overstrand,financials,trade_creditors_total FY2023,missing,no row in source cube
+WC032,Overstrand,financials,trade_creditors_total FY2024,missing,no row in source cube
+WC032,Overstrand,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+WC033,Cape Agulhas,financials,consumer_debtors_total FY2023,missing,no row in source cube
+WC033,Cape Agulhas,financials,consumer_debtors_total FY2025,missing,no row in source cube
+WC033,Cape Agulhas,financials,trade_creditors_total FY2025,missing,no row in source cube
+WC034,Swellendam,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+WC041,Kannaland,audit_opinions,audit_opinion FY2023,outstanding,audit outcome not yet published
+WC041,Kannaland,financials,capital_expenditure FY2023,missing,no row in source cube
+WC041,Kannaland,financials,cash_and_equivalents FY2023,missing,no row in source cube
+WC041,Kannaland,financials,consumer_debtors_total FY2023,missing,no row in source cube
+WC041,Kannaland,financials,councillor_remuneration FY2023,missing,no row in source cube
+WC041,Kannaland,financials,employee_related_costs FY2023,missing,no row in source cube
+WC041,Kannaland,financials,ppe_carrying_value FY2023,missing,no row in source cube
+WC041,Kannaland,financials,property_rates_revenue FY2023,missing,no row in source cube
+WC041,Kannaland,financials,repairs_and_maintenance FY2023,missing,no row in source cube
+WC041,Kannaland,financials,service_charges_revenue FY2023,missing,no row in source cube
+WC041,Kannaland,financials,total_operating_expenditure FY2023,missing,no row in source cube
+WC041,Kannaland,financials,total_operating_revenue FY2023,missing,no row in source cube
+WC041,Kannaland,financials,trade_creditors_total FY2023,missing,no row in source cube
+WC041,Kannaland,financials,transfers_and_subsidies_revenue FY2023,missing,no row in source cube
+WC044,George,financials,consumer_debtors_total FY2025,missing,no row in source cube
+WC045,Oudtshoorn,financials,capital_expenditure FY2023,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+WC045,Oudtshoorn,financials,capital_expenditure FY2024,fallback_used,capital_v2 audited figure ~0 (corrupt); cash-flow 'payments for capital assets' (cflow_v2 0310) used
+WC045,Oudtshoorn,financials,trade_creditors_total FY2025,zero_reported,source reported 0.0; treated as missing
+WC047,Bitou,financials,consumer_debtors_total FY2023,missing,no row in source cube
+WC047,Bitou,financials,trade_creditors_total FY2023,missing,no row in source cube
+WC051,Laingsburg,financials,consumer_debtors_total FY2024,missing,no row in source cube
+WC051,Laingsburg,financials,trade_creditors_total FY2024,missing,no row in source cube
+WC052,Prince Albert,financials,trade_creditors_total FY2023,zero_reported,source reported 0.0; treated as missing
+WC052,Prince Albert,financials,trade_creditors_total FY2024,zero_reported,source reported 0.0; treated as missing
+WC052,Prince Albert,financials,trade_creditors_total FY2025,zero_reported,source reported 0.0; treated as missing

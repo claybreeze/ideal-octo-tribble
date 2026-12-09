@@ -1,0 +1,2057 @@
+demarcation_code,financial_year_end,opinion_code,opinion_label
+BUF,2018,qualified,Qualified
+BUF,2019,qualified,Qualified
+BUF,2020,qualified,Qualified
+BUF,2021,qualified,Qualified
+BUF,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+BUF,2023,qualified,Qualified
+BUF,2024,qualified,Qualified
+BUF,2025,qualified,Qualified
+CPT,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+CPT,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+CPT,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+CPT,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+CPT,2022,unqualified,Unqualified - No findings
+CPT,2023,unqualified,Unqualified - No findings
+CPT,2024,unqualified,Unqualified - No findings
+CPT,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC1,2018,unqualified,Unqualified - No findings
+DC1,2019,unqualified,Unqualified - No findings
+DC1,2020,unqualified,Unqualified - No findings
+DC1,2021,unqualified,Unqualified - No findings
+DC1,2022,unqualified,Unqualified - No findings
+DC1,2023,unqualified,Unqualified - No findings
+DC1,2024,unqualified,Unqualified - No findings
+DC1,2025,unqualified,Unqualified - No findings
+DC10,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC10,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC10,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC10,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC10,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC10,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC10,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC10,2025,unqualified,Unqualified - No findings
+DC12,2018,qualified,Qualified
+DC12,2019,disclaimer,Disclaimer of opinion
+DC12,2020,adverse,Adverse opinion
+DC12,2021,adverse,Adverse opinion
+DC12,2022,disclaimer,Disclaimer of opinion
+DC12,2023,disclaimer,Disclaimer of opinion
+DC12,2024,qualified,Qualified
+DC12,2025,qualified,Qualified
+DC13,2018,qualified,Qualified
+DC13,2019,disclaimer,Disclaimer of opinion
+DC13,2020,disclaimer,Disclaimer of opinion
+DC13,2021,disclaimer,Disclaimer of opinion
+DC13,2022,qualified,Qualified
+DC13,2023,qualified,Qualified
+DC13,2024,qualified,Qualified
+DC13,2025,qualified,Qualified
+DC14,2018,unqualified,Unqualified - No findings
+DC14,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC14,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC14,2021,unqualified,Unqualified - No findings
+DC14,2022,unqualified,Unqualified - No findings
+DC14,2023,unqualified,Unqualified - No findings
+DC14,2024,unqualified,Unqualified - No findings
+DC14,2025,unqualified,Unqualified - No findings
+DC15,2018,qualified,Qualified
+DC15,2019,qualified,Qualified
+DC15,2020,qualified,Qualified
+DC15,2021,qualified,Qualified
+DC15,2022,qualified,Qualified
+DC15,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC15,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC15,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC16,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC16,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC16,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC16,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC16,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC16,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC16,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC16,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC18,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC18,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC18,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC18,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC18,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC18,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC18,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC18,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC19,2018,qualified,Qualified
+DC19,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC19,2020,qualified,Qualified
+DC19,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC19,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC19,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC19,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC19,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC2,2018,unqualified,Unqualified - No findings
+DC2,2019,unqualified,Unqualified - No findings
+DC2,2020,unqualified,Unqualified - No findings
+DC2,2021,unqualified,Unqualified - No findings
+DC2,2022,unqualified,Unqualified - No findings
+DC2,2023,unqualified,Unqualified - No findings
+DC2,2024,unqualified,Unqualified - No findings
+DC2,2025,unqualified,Unqualified - No findings
+DC20,2018,qualified,Qualified
+DC20,2019,disclaimer,Disclaimer of opinion
+DC20,2020,qualified,Qualified
+DC20,2021,qualified,Qualified
+DC20,2022,qualified,Qualified
+DC20,2023,qualified,Qualified
+DC20,2024,qualified,Qualified
+DC20,2025,qualified,Qualified
+DC21,2018,adverse,Adverse opinion
+DC21,2019,qualified,Qualified
+DC21,2020,qualified,Qualified
+DC21,2021,qualified,Qualified
+DC21,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC21,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC21,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC21,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC22,2018,qualified,Qualified
+DC22,2019,qualified,Qualified
+DC22,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC22,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC22,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC22,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC22,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC22,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC23,2018,qualified,Qualified
+DC23,2019,qualified,Qualified
+DC23,2020,qualified,Qualified
+DC23,2021,qualified,Qualified
+DC23,2022,qualified,Qualified
+DC23,2023,qualified,Qualified
+DC23,2024,qualified,Qualified
+DC23,2025,qualified,Qualified
+DC24,2018,adverse,Adverse opinion
+DC24,2019,disclaimer,Disclaimer of opinion
+DC24,2020,disclaimer,Disclaimer of opinion
+DC24,2021,qualified,Qualified
+DC24,2022,adverse,Adverse opinion
+DC24,2023,adverse,Adverse opinion
+DC24,2024,adverse,Adverse opinion
+DC24,2025,qualified,Qualified
+DC25,2018,qualified,Qualified
+DC25,2019,qualified,Qualified
+DC25,2020,disclaimer,Disclaimer of opinion
+DC25,2021,qualified,Qualified
+DC25,2022,qualified,Qualified
+DC25,2023,qualified,Qualified
+DC25,2024,qualified,Qualified
+DC25,2025,qualified,Qualified
+DC26,2018,qualified,Qualified
+DC26,2019,qualified,Qualified
+DC26,2020,qualified,Qualified
+DC26,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC26,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC26,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC26,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC26,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC27,2018,qualified,Qualified
+DC27,2019,qualified,Qualified
+DC27,2020,adverse,Adverse opinion
+DC27,2021,disclaimer,Disclaimer of opinion
+DC27,2022,disclaimer,Disclaimer of opinion
+DC27,2023,qualified,Qualified
+DC27,2024,qualified,Qualified
+DC27,2025,qualified,Qualified
+DC28,2018,qualified,Qualified
+DC28,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC28,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC28,2021,unqualified,Unqualified - No findings
+DC28,2022,unqualified,Unqualified - No findings
+DC28,2023,unqualified,Unqualified - No findings
+DC28,2024,unqualified,Unqualified - No findings
+DC28,2025,unqualified,Unqualified - No findings
+DC29,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC29,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC29,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC29,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC29,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC29,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC29,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC29,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC3,2018,unqualified,Unqualified - No findings
+DC3,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC3,2020,unqualified,Unqualified - No findings
+DC3,2021,unqualified,Unqualified - No findings
+DC3,2022,unqualified,Unqualified - No findings
+DC3,2023,unqualified,Unqualified - No findings
+DC3,2024,unqualified,Unqualified - No findings
+DC3,2025,unqualified,Unqualified - No findings
+DC30,2018,unqualified,Unqualified - No findings
+DC30,2019,unqualified,Unqualified - No findings
+DC30,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC30,2021,unqualified,Unqualified - No findings
+DC30,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC30,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC30,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC30,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC31,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC31,2019,unqualified,Unqualified - No findings
+DC31,2020,unqualified,Unqualified - No findings
+DC31,2021,unqualified,Unqualified - No findings
+DC31,2022,unqualified,Unqualified - No findings
+DC31,2023,unqualified,Unqualified - No findings
+DC31,2024,unqualified,Unqualified - No findings
+DC31,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC32,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC32,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC32,2020,unqualified,Unqualified - No findings
+DC32,2021,unqualified,Unqualified - No findings
+DC32,2022,unqualified,Unqualified - No findings
+DC32,2023,unqualified,Unqualified - No findings
+DC32,2024,unqualified,Unqualified - No findings
+DC32,2025,unqualified,Unqualified - No findings
+DC33,2018,adverse,Adverse opinion
+DC33,2019,qualified,Qualified
+DC33,2020,qualified,Qualified
+DC33,2021,disclaimer,Disclaimer of opinion
+DC33,2022,disclaimer,Disclaimer of opinion
+DC33,2023,qualified,Qualified
+DC33,2024,qualified,Qualified
+DC33,2025,qualified,Qualified
+DC34,2018,disclaimer,Disclaimer of opinion
+DC34,2019,qualified,Qualified
+DC34,2020,qualified,Qualified
+DC34,2021,qualified,Qualified
+DC34,2022,qualified,Qualified
+DC34,2023,qualified,Qualified
+DC34,2024,qualified,Qualified
+DC34,2025,qualified,Qualified
+DC35,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC35,2019,unqualified,Unqualified - No findings
+DC35,2020,unqualified,Unqualified - No findings
+DC35,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC35,2022,unqualified,Unqualified - No findings
+DC35,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC35,2024,unqualified,Unqualified - No findings
+DC35,2025,unqualified,Unqualified - No findings
+DC36,2018,qualified,Qualified
+DC36,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC36,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC36,2021,unqualified,Unqualified - No findings
+DC36,2022,unqualified,Unqualified - No findings
+DC36,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC36,2024,unqualified,Unqualified - No findings
+DC36,2025,unqualified,Unqualified - No findings
+DC37,2018,disclaimer,Disclaimer of opinion
+DC37,2019,outstanding,Outstanding
+DC37,2020,qualified,Qualified
+DC37,2021,outstanding,Outstanding
+DC37,2022,qualified,Qualified
+DC37,2023,qualified,Qualified
+DC37,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC37,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC38,2018,disclaimer,Disclaimer of opinion
+DC38,2019,outstanding,Outstanding
+DC38,2020,adverse,Adverse opinion
+DC38,2021,adverse,Adverse opinion
+DC38,2022,adverse,Adverse opinion
+DC38,2023,qualified,Qualified
+DC38,2024,qualified,Qualified
+DC38,2025,qualified,Qualified
+DC39,2018,qualified,Qualified
+DC39,2019,disclaimer,Disclaimer of opinion
+DC39,2020,disclaimer,Disclaimer of opinion
+DC39,2021,qualified,Qualified
+DC39,2022,qualified,Qualified
+DC39,2023,qualified,Qualified
+DC39,2024,qualified,Qualified
+DC39,2025,qualified,Qualified
+DC4,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC4,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC4,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC4,2021,unqualified,Unqualified - No findings
+DC4,2022,unqualified,Unqualified - No findings
+DC4,2023,unqualified,Unqualified - No findings
+DC4,2024,unqualified,Unqualified - No findings
+DC4,2025,unqualified,Unqualified - No findings
+DC40,2018,qualified,Qualified
+DC40,2019,qualified,Qualified
+DC40,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC40,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC40,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC40,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC40,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC40,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC42,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC42,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC42,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC42,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC42,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC42,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC42,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC42,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC43,2018,qualified,Qualified
+DC43,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC43,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC43,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC43,2022,qualified,Qualified
+DC43,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC43,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC43,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC44,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC44,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC44,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC44,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC44,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC44,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC44,2024,unqualified,Unqualified - No findings
+DC44,2025,qualified,Qualified
+DC45,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC45,2019,unqualified,Unqualified - No findings
+DC45,2020,unqualified,Unqualified - No findings
+DC45,2021,unqualified,Unqualified - No findings
+DC45,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC45,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC45,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC45,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC47,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC47,2019,qualified,Qualified
+DC47,2020,qualified,Qualified
+DC47,2021,qualified,Qualified
+DC47,2022,qualified,Qualified
+DC47,2023,qualified,Qualified
+DC47,2024,qualified,Qualified
+DC47,2025,qualified,Qualified
+DC48,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC48,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC48,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC48,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC48,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC48,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC48,2024,unqualified,Unqualified - No findings
+DC48,2025,unqualified,Unqualified - No findings
+DC5,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC5,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC5,2020,unqualified,Unqualified - No findings
+DC5,2021,unqualified,Unqualified - No findings
+DC5,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC5,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC5,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC5,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC6,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC6,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC6,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC6,2021,unqualified,Unqualified - No findings
+DC6,2022,unqualified,Unqualified - No findings
+DC6,2023,unqualified,Unqualified - No findings
+DC6,2024,unqualified,Unqualified - No findings
+DC6,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC7,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC7,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC7,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC7,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC7,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC7,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC7,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC7,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC8,2018,unqualified,Unqualified - No findings
+DC8,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC8,2020,unqualified,Unqualified - No findings
+DC8,2021,unqualified,Unqualified - No findings
+DC8,2022,unqualified,Unqualified - No findings
+DC8,2023,unqualified,Unqualified - No findings
+DC8,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC8,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC9,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC9,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+DC9,2020,unqualified,Unqualified - No findings
+DC9,2021,unqualified,Unqualified - No findings
+DC9,2022,unqualified,Unqualified - No findings
+DC9,2023,unqualified,Unqualified - No findings
+DC9,2024,unqualified,Unqualified - No findings
+DC9,2025,unqualified,Unqualified - No findings
+EC101,2018,disclaimer,Disclaimer of opinion
+EC101,2019,disclaimer,Disclaimer of opinion
+EC101,2020,qualified,Qualified
+EC101,2021,qualified,Qualified
+EC101,2022,qualified,Qualified
+EC101,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC101,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC101,2025,qualified,Qualified
+EC102,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC102,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC102,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC102,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC102,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC102,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC102,2024,qualified,Qualified
+EC102,2025,qualified,Qualified
+EC104,2018,qualified,Qualified
+EC104,2019,disclaimer,Disclaimer of opinion
+EC104,2020,disclaimer,Disclaimer of opinion
+EC104,2021,disclaimer,Disclaimer of opinion
+EC104,2022,disclaimer,Disclaimer of opinion
+EC104,2023,disclaimer,Disclaimer of opinion
+EC104,2024,disclaimer,Disclaimer of opinion
+EC104,2025,disclaimer,Disclaimer of opinion
+EC105,2018,qualified,Qualified
+EC105,2019,qualified,Qualified
+EC105,2020,qualified,Qualified
+EC105,2021,qualified,Qualified
+EC105,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC105,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC105,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC105,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC106,2018,qualified,Qualified
+EC106,2019,disclaimer,Disclaimer of opinion
+EC106,2020,disclaimer,Disclaimer of opinion
+EC106,2021,disclaimer,Disclaimer of opinion
+EC106,2022,disclaimer,Disclaimer of opinion
+EC106,2023,disclaimer,Disclaimer of opinion
+EC106,2024,disclaimer,Disclaimer of opinion
+EC106,2025,disclaimer,Disclaimer of opinion
+EC108,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC108,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC108,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC108,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC108,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC108,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC108,2024,unqualified,Unqualified - No findings
+EC108,2025,unqualified,Unqualified - No findings
+EC109,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC109,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC109,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC109,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC109,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC109,2023,qualified,Qualified
+EC109,2024,adverse,Adverse opinion
+EC109,2025,qualified,Qualified
+EC121,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC121,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC121,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC121,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC121,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC121,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC121,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC121,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC122,2018,adverse,Adverse opinion
+EC122,2019,qualified,Qualified
+EC122,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC122,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC122,2022,unqualified,Unqualified - No findings
+EC122,2023,unqualified,Unqualified - No findings
+EC122,2024,unqualified,Unqualified - No findings
+EC122,2025,unqualified,Unqualified - No findings
+EC123,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC123,2019,disclaimer,Disclaimer of opinion
+EC123,2020,qualified,Qualified
+EC123,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC123,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC123,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC123,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC123,2025,unqualified,Unqualified - No findings
+EC124,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC124,2019,qualified,Qualified
+EC124,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC124,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC124,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC124,2023,qualified,Qualified
+EC124,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC124,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC126,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC126,2019,qualified,Qualified
+EC126,2020,qualified,Qualified
+EC126,2021,qualified,Qualified
+EC126,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC126,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC126,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC126,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC129,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC129,2019,qualified,Qualified
+EC129,2020,qualified,Qualified
+EC129,2021,qualified,Qualified
+EC129,2022,qualified,Qualified
+EC129,2023,qualified,Qualified
+EC129,2024,qualified,Qualified
+EC129,2025,qualified,Qualified
+EC131,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC131,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC131,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC131,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC131,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC131,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC131,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC131,2025,qualified,Qualified
+EC135,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC135,2019,qualified,Qualified
+EC135,2020,qualified,Qualified
+EC135,2021,qualified,Qualified
+EC135,2022,qualified,Qualified
+EC135,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC135,2024,qualified,Qualified
+EC135,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC136,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC136,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC136,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC136,2021,qualified,Qualified
+EC136,2022,qualified,Qualified
+EC136,2023,qualified,Qualified
+EC136,2024,qualified,Qualified
+EC136,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC137,2018,qualified,Qualified
+EC137,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC137,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC137,2021,qualified,Qualified
+EC137,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC137,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC137,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC137,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC138,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC138,2019,qualified,Qualified
+EC138,2020,adverse,Adverse opinion
+EC138,2021,qualified,Qualified
+EC138,2022,qualified,Qualified
+EC138,2023,qualified,Qualified
+EC138,2024,qualified,Qualified
+EC138,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC139,2018,disclaimer,Disclaimer of opinion
+EC139,2019,outstanding,Outstanding
+EC139,2020,qualified,Qualified
+EC139,2021,qualified,Qualified
+EC139,2022,qualified,Qualified
+EC139,2023,qualified,Qualified
+EC139,2024,qualified,Qualified
+EC139,2025,qualified,Qualified
+EC141,2018,adverse,Adverse opinion
+EC141,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC141,2020,unqualified,Unqualified - No findings
+EC141,2021,unqualified,Unqualified - No findings
+EC141,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC141,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC141,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC141,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC142,2018,unqualified,Unqualified - No findings
+EC142,2019,unqualified,Unqualified - No findings
+EC142,2020,unqualified,Unqualified - No findings
+EC142,2021,unqualified,Unqualified - No findings
+EC142,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC142,2023,unqualified,Unqualified - No findings
+EC142,2024,unqualified,Unqualified - No findings
+EC142,2025,unqualified,Unqualified - No findings
+EC145,2018,disclaimer,Disclaimer of opinion
+EC145,2019,disclaimer,Disclaimer of opinion
+EC145,2020,qualified,Qualified
+EC145,2021,disclaimer,Disclaimer of opinion
+EC145,2022,adverse,Adverse opinion
+EC145,2023,qualified,Qualified
+EC145,2024,qualified,Qualified
+EC145,2025,qualified,Qualified
+EC153,2018,qualified,Qualified
+EC153,2019,disclaimer,Disclaimer of opinion
+EC153,2020,disclaimer,Disclaimer of opinion
+EC153,2021,qualified,Qualified
+EC153,2022,qualified,Qualified
+EC153,2023,qualified,Qualified
+EC153,2024,qualified,Qualified
+EC153,2025,qualified,Qualified
+EC154,2018,qualified,Qualified
+EC154,2019,qualified,Qualified
+EC154,2020,qualified,Qualified
+EC154,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC154,2022,qualified,Qualified
+EC154,2023,qualified,Qualified
+EC154,2024,qualified,Qualified
+EC154,2025,qualified,Qualified
+EC155,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC155,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC155,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC155,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC155,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC155,2023,qualified,Qualified
+EC155,2024,qualified,Qualified
+EC155,2025,qualified,Qualified
+EC156,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC156,2019,qualified,Qualified
+EC156,2020,qualified,Qualified
+EC156,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC156,2022,qualified,Qualified
+EC156,2023,qualified,Qualified
+EC156,2024,qualified,Qualified
+EC156,2025,qualified,Qualified
+EC157,2018,qualified,Qualified
+EC157,2019,qualified,Qualified
+EC157,2020,qualified,Qualified
+EC157,2021,qualified,Qualified
+EC157,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC157,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC157,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC157,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC441,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC441,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC441,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC441,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC441,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC441,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC441,2024,qualified,Qualified
+EC441,2025,qualified,Qualified
+EC442,2018,qualified,Qualified
+EC442,2019,qualified,Qualified
+EC442,2020,qualified,Qualified
+EC442,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC442,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC442,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC442,2024,unqualified,Unqualified - No findings
+EC442,2025,unqualified,Unqualified - No findings
+EC443,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC443,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC443,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC443,2021,unqualified,Unqualified - No findings
+EC443,2022,unqualified,Unqualified - No findings
+EC443,2023,unqualified,Unqualified - No findings
+EC443,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC443,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC444,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC444,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC444,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC444,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC444,2022,qualified,Qualified
+EC444,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC444,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EC444,2025,unqualified,Unqualified - No findings
+EKU,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EKU,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EKU,2020,unqualified,Unqualified - No findings
+EKU,2021,unqualified,Unqualified - No findings
+EKU,2022,unqualified,Unqualified - No findings
+EKU,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EKU,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+EKU,2025,qualified,Qualified
+ETH,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+ETH,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+ETH,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+ETH,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+ETH,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+ETH,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+ETH,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+ETH,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS161,2018,qualified,Qualified
+FS161,2019,qualified,Qualified
+FS161,2020,qualified,Qualified
+FS161,2021,qualified,Qualified
+FS161,2022,qualified,Qualified
+FS161,2023,qualified,Qualified
+FS161,2024,qualified,Qualified
+FS161,2025,qualified,Qualified
+FS162,2018,qualified,Qualified
+FS162,2019,outstanding,Outstanding
+FS162,2020,disclaimer,Disclaimer of opinion
+FS162,2021,outstanding,Outstanding
+FS162,2022,qualified,Qualified
+FS162,2023,qualified,Qualified
+FS162,2024,qualified,Qualified
+FS162,2025,qualified,Qualified
+FS163,2018,qualified,Qualified
+FS163,2019,qualified,Qualified
+FS163,2020,qualified,Qualified
+FS163,2021,outstanding,Outstanding
+FS163,2022,qualified,Qualified
+FS163,2023,disclaimer,Disclaimer of opinion
+FS163,2024,disclaimer,Disclaimer of opinion
+FS163,2025,disclaimer,Disclaimer of opinion
+FS181,2018,outstanding,Outstanding
+FS181,2019,outstanding,Outstanding
+FS181,2020,outstanding,Outstanding
+FS181,2021,outstanding,Outstanding
+FS181,2022,disclaimer,Disclaimer of opinion
+FS181,2023,disclaimer,Disclaimer of opinion
+FS181,2024,disclaimer,Disclaimer of opinion
+FS181,2025,disclaimer,Disclaimer of opinion
+FS182,2018,disclaimer,Disclaimer of opinion
+FS182,2019,outstanding,Outstanding
+FS182,2020,qualified,Qualified
+FS182,2021,outstanding,Outstanding
+FS182,2022,disclaimer,Disclaimer of opinion
+FS182,2023,qualified,Qualified
+FS182,2024,qualified,Qualified
+FS182,2025,qualified,Qualified
+FS183,2018,qualified,Qualified
+FS183,2019,qualified,Qualified
+FS183,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS183,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS183,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS183,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS183,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS183,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS184,2018,qualified,Qualified
+FS184,2019,outstanding,Outstanding
+FS184,2020,qualified,Qualified
+FS184,2021,qualified,Qualified
+FS184,2022,qualified,Qualified
+FS184,2023,qualified,Qualified
+FS184,2024,qualified,Qualified
+FS184,2025,qualified,Qualified
+FS185,2018,qualified,Qualified
+FS185,2019,disclaimer,Disclaimer of opinion
+FS185,2020,qualified,Qualified
+FS185,2021,outstanding,Outstanding
+FS185,2022,qualified,Qualified
+FS185,2023,qualified,Qualified
+FS185,2024,qualified,Qualified
+FS185,2025,outstanding,Outstanding
+FS191,2018,qualified,Qualified
+FS191,2019,qualified,Qualified
+FS191,2020,qualified,Qualified
+FS191,2021,qualified,Qualified
+FS191,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS191,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS191,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS191,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS192,2018,qualified,Qualified
+FS192,2019,qualified,Qualified
+FS192,2020,qualified,Qualified
+FS192,2021,qualified,Qualified
+FS192,2022,qualified,Qualified
+FS192,2023,outstanding,Outstanding
+FS192,2024,qualified,Qualified
+FS192,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS193,2018,qualified,Qualified
+FS193,2019,disclaimer,Disclaimer of opinion
+FS193,2020,disclaimer,Disclaimer of opinion
+FS193,2021,outstanding,Outstanding
+FS193,2022,disclaimer,Disclaimer of opinion
+FS193,2023,disclaimer,Disclaimer of opinion
+FS193,2024,disclaimer,Disclaimer of opinion
+FS193,2025,disclaimer,Disclaimer of opinion
+FS194,2018,outstanding,Outstanding
+FS194,2019,outstanding,Outstanding
+FS194,2020,disclaimer,Disclaimer of opinion
+FS194,2021,outstanding,Outstanding
+FS194,2022,outstanding,Outstanding
+FS194,2023,outstanding,Outstanding
+FS194,2024,disclaimer,Disclaimer of opinion
+FS194,2025,outstanding,Outstanding
+FS195,2018,qualified,Qualified
+FS195,2019,outstanding,Outstanding
+FS195,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS195,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS195,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS195,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS195,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS195,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS196,2018,qualified,Qualified
+FS196,2019,outstanding,Outstanding
+FS196,2020,qualified,Qualified
+FS196,2021,outstanding,Outstanding
+FS196,2022,qualified,Qualified
+FS196,2023,qualified,Qualified
+FS196,2024,qualified,Qualified
+FS196,2025,qualified,Qualified
+FS201,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS201,2019,qualified,Qualified
+FS201,2020,qualified,Qualified
+FS201,2021,qualified,Qualified
+FS201,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+FS201,2023,outstanding,Outstanding
+FS201,2024,qualified,Qualified
+FS201,2025,qualified,Qualified
+FS203,2018,disclaimer,Disclaimer of opinion
+FS203,2019,qualified,Qualified
+FS203,2020,qualified,Qualified
+FS203,2021,qualified,Qualified
+FS203,2022,qualified,Qualified
+FS203,2023,qualified,Qualified
+FS203,2024,qualified,Qualified
+FS203,2025,qualified,Qualified
+FS204,2018,qualified,Qualified
+FS204,2019,qualified,Qualified
+FS204,2020,qualified,Qualified
+FS204,2021,qualified,Qualified
+FS204,2022,qualified,Qualified
+FS204,2023,qualified,Qualified
+FS204,2024,qualified,Qualified
+FS204,2025,qualified,Qualified
+FS205,2018,disclaimer,Disclaimer of opinion
+FS205,2019,outstanding,Outstanding
+FS205,2020,qualified,Qualified
+FS205,2021,outstanding,Outstanding
+FS205,2022,qualified,Qualified
+FS205,2023,outstanding,Outstanding
+FS205,2024,qualified,Qualified
+FS205,2025,qualified,Qualified
+GT421,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT421,2019,outstanding,Outstanding
+GT421,2020,qualified,Qualified
+GT421,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT421,2022,qualified,Qualified
+GT421,2023,qualified,Qualified
+GT421,2024,qualified,Qualified
+GT421,2025,qualified,Qualified
+GT422,2018,unqualified,Unqualified - No findings
+GT422,2019,unqualified,Unqualified - No findings
+GT422,2020,unqualified,Unqualified - No findings
+GT422,2021,unqualified,Unqualified - No findings
+GT422,2022,unqualified,Unqualified - No findings
+GT422,2023,unqualified,Unqualified - No findings
+GT422,2024,unqualified,Unqualified - No findings
+GT422,2025,unqualified,Unqualified - No findings
+GT423,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT423,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT423,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT423,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT423,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT423,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT423,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT423,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT481,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT481,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT481,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT481,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT481,2022,qualified,Qualified
+GT481,2023,qualified,Qualified
+GT481,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT481,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT484,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT484,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT484,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT484,2021,adverse,Adverse opinion
+GT484,2022,disclaimer,Disclaimer of opinion
+GT484,2023,disclaimer,Disclaimer of opinion
+GT484,2024,qualified,Qualified
+GT484,2025,qualified,Qualified
+GT485,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT485,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT485,2020,qualified,Qualified
+GT485,2021,qualified,Qualified
+GT485,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT485,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT485,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+GT485,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+JHB,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+JHB,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+JHB,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+JHB,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+JHB,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+JHB,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+JHB,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+JHB,2025,qualified,Qualified
+KZN212,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN212,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN212,2020,qualified,Qualified
+KZN212,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN212,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN212,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN212,2024,qualified,Qualified
+KZN212,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN213,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN213,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN213,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN213,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN213,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN213,2023,qualified,Qualified
+KZN213,2024,adverse,Adverse opinion
+KZN213,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN214,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN214,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN214,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN214,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN214,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN214,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN214,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN214,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN216,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN216,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN216,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN216,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN216,2022,unqualified,Unqualified - No findings
+KZN216,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN216,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN216,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN221,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN221,2019,qualified,Qualified
+KZN221,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN221,2021,qualified,Qualified
+KZN221,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN221,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN221,2024,unqualified,Unqualified - No findings
+KZN221,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN222,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN222,2019,qualified,Qualified
+KZN222,2020,qualified,Qualified
+KZN222,2021,qualified,Qualified
+KZN222,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN222,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN222,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN222,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN223,2018,disclaimer,Disclaimer of opinion
+KZN223,2019,disclaimer,Disclaimer of opinion
+KZN223,2020,qualified,Qualified
+KZN223,2021,qualified,Qualified
+KZN223,2022,qualified,Qualified
+KZN223,2023,qualified,Qualified
+KZN223,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN223,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN224,2018,qualified,Qualified
+KZN224,2019,qualified,Qualified
+KZN224,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN224,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN224,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN224,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN224,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN224,2025,adverse,Adverse opinion
+KZN225,2018,adverse,Adverse opinion
+KZN225,2019,qualified,Qualified
+KZN225,2020,qualified,Qualified
+KZN225,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN225,2022,qualified,Qualified
+KZN225,2023,qualified,Qualified
+KZN225,2024,qualified,Qualified
+KZN225,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN226,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN226,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN226,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN226,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN226,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN226,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN226,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN226,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN227,2018,adverse,Adverse opinion
+KZN227,2019,qualified,Qualified
+KZN227,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN227,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN227,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN227,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN227,2024,unqualified,Unqualified - No findings
+KZN227,2025,unqualified,Unqualified - No findings
+KZN235,2018,unqualified,Unqualified - No findings
+KZN235,2019,unqualified,Unqualified - No findings
+KZN235,2020,unqualified,Unqualified - No findings
+KZN235,2021,unqualified,Unqualified - No findings
+KZN235,2022,unqualified,Unqualified - No findings
+KZN235,2023,unqualified,Unqualified - No findings
+KZN235,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN235,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN237,2018,adverse,Adverse opinion
+KZN237,2019,outstanding,Outstanding
+KZN237,2020,disclaimer,Disclaimer of opinion
+KZN237,2021,disclaimer,Disclaimer of opinion
+KZN237,2022,qualified,Qualified
+KZN237,2023,qualified,Qualified
+KZN237,2024,qualified,Qualified
+KZN237,2025,qualified,Qualified
+KZN238,2018,qualified,Qualified
+KZN238,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN238,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN238,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN238,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN238,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN238,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN238,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN241,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN241,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN241,2020,qualified,Qualified
+KZN241,2021,qualified,Qualified
+KZN241,2022,qualified,Qualified
+KZN241,2023,qualified,Qualified
+KZN241,2024,disclaimer,Disclaimer of opinion
+KZN241,2025,qualified,Qualified
+KZN242,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN242,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN242,2020,disclaimer,Disclaimer of opinion
+KZN242,2021,disclaimer,Disclaimer of opinion
+KZN242,2022,qualified,Qualified
+KZN242,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN242,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN242,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN244,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN244,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN244,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN244,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN244,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN244,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN244,2024,unqualified,Unqualified - No findings
+KZN244,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN245,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN245,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN245,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN245,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN245,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN245,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN245,2024,unqualified,Unqualified - No findings
+KZN245,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN252,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN252,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN252,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN252,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN252,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN252,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN252,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN252,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN253,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN253,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN253,2020,qualified,Qualified
+KZN253,2021,qualified,Qualified
+KZN253,2022,qualified,Qualified
+KZN253,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN253,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN253,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN254,2018,qualified,Qualified
+KZN254,2019,qualified,Qualified
+KZN254,2020,qualified,Qualified
+KZN254,2021,qualified,Qualified
+KZN254,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN254,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN254,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN254,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN261,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN261,2019,qualified,Qualified
+KZN261,2020,qualified,Qualified
+KZN261,2021,qualified,Qualified
+KZN261,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN261,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN261,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN261,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN262,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN262,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN262,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN262,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN262,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN262,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN262,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN262,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN263,2018,qualified,Qualified
+KZN263,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN263,2020,qualified,Qualified
+KZN263,2021,qualified,Qualified
+KZN263,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN263,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN263,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN263,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN265,2018,adverse,Adverse opinion
+KZN265,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN265,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN265,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN265,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN265,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN265,2024,qualified,Qualified
+KZN265,2025,qualified,Qualified
+KZN266,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN266,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN266,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN266,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN266,2022,qualified,Qualified
+KZN266,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN266,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN266,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN271,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN271,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN271,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN271,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN271,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN271,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN271,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN271,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN272,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN272,2019,qualified,Qualified
+KZN272,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN272,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN272,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN272,2023,qualified,Qualified
+KZN272,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN272,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN275,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN275,2019,qualified,Qualified
+KZN275,2020,qualified,Qualified
+KZN275,2021,qualified,Qualified
+KZN275,2022,qualified,Qualified
+KZN275,2023,qualified,Qualified
+KZN275,2024,qualified,Qualified
+KZN275,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN276,2018,qualified,Qualified
+KZN276,2019,qualified,Qualified
+KZN276,2020,qualified,Qualified
+KZN276,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN276,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN276,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN276,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN276,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN281,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN281,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN281,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN281,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN281,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN281,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN281,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN281,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN282,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN282,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN282,2020,unqualified,Unqualified - No findings
+KZN282,2021,unqualified,Unqualified - No findings
+KZN282,2022,unqualified,Unqualified - No findings
+KZN282,2023,unqualified,Unqualified - No findings
+KZN282,2024,unqualified,Unqualified - No findings
+KZN282,2025,unqualified,Unqualified - No findings
+KZN284,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN284,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN284,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN284,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN284,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN284,2023,unqualified,Unqualified - No findings
+KZN284,2024,unqualified,Unqualified - No findings
+KZN284,2025,unqualified,Unqualified - No findings
+KZN285,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN285,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN285,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN285,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN285,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN285,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN285,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN285,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN286,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN286,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN286,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN286,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN286,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN286,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN286,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN286,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN291,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN291,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN291,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN291,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN291,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN291,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN291,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN291,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN292,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN292,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN292,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN292,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN292,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN292,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN292,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN292,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN293,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN293,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN293,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN293,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN293,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN293,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN293,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN293,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN294,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN294,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN294,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN294,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN294,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN294,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN294,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN294,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN433,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN433,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN433,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN433,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN433,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN433,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN433,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN433,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN434,2018,qualified,Qualified
+KZN434,2019,qualified,Qualified
+KZN434,2020,qualified,Qualified
+KZN434,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN434,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN434,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN434,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN434,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN435,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN435,2019,qualified,Qualified
+KZN435,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN435,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN435,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN435,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN435,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN435,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN436,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN436,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN436,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN436,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN436,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN436,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN436,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+KZN436,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM331,2018,qualified,Qualified
+LIM331,2019,qualified,Qualified
+LIM331,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM331,2021,qualified,Qualified
+LIM331,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM331,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM331,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM331,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM332,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM332,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM332,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM332,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM332,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM332,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM332,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM332,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM333,2018,qualified,Qualified
+LIM333,2019,qualified,Qualified
+LIM333,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM333,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM333,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM333,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM333,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM333,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM334,2018,qualified,Qualified
+LIM334,2019,qualified,Qualified
+LIM334,2020,qualified,Qualified
+LIM334,2021,qualified,Qualified
+LIM334,2022,qualified,Qualified
+LIM334,2023,qualified,Qualified
+LIM334,2024,qualified,Qualified
+LIM334,2025,qualified,Qualified
+LIM335,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM335,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM335,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM335,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM335,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM335,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM335,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM335,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM341,2018,qualified,Qualified
+LIM341,2019,qualified,Qualified
+LIM341,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM341,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM341,2022,qualified,Qualified
+LIM341,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM341,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM341,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM343,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM343,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM343,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM343,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM343,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM343,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM343,2024,qualified,Qualified
+LIM343,2025,qualified,Qualified
+LIM344,2018,qualified,Qualified
+LIM344,2019,qualified,Qualified
+LIM344,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM344,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM344,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM344,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM344,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM344,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM345,2018,disclaimer,Disclaimer of opinion
+LIM345,2019,qualified,Qualified
+LIM345,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM345,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM345,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM345,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM345,2024,qualified,Qualified
+LIM345,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM351,2018,qualified,Qualified
+LIM351,2019,qualified,Qualified
+LIM351,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM351,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM351,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM351,2023,qualified,Qualified
+LIM351,2024,qualified,Qualified
+LIM351,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM353,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM353,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM353,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM353,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM353,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM353,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM353,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM353,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM354,2018,qualified,Qualified
+LIM354,2019,outstanding,Outstanding
+LIM354,2020,qualified,Qualified
+LIM354,2021,qualified,Qualified
+LIM354,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM354,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM354,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM354,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM355,2018,qualified,Qualified
+LIM355,2019,qualified,Qualified
+LIM355,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM355,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM355,2022,qualified,Qualified
+LIM355,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM355,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM355,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM361,2018,disclaimer,Disclaimer of opinion
+LIM361,2019,outstanding,Outstanding
+LIM361,2020,qualified,Qualified
+LIM361,2021,qualified,Qualified
+LIM361,2022,qualified,Qualified
+LIM361,2023,qualified,Qualified
+LIM361,2024,disclaimer,Disclaimer of opinion
+LIM361,2025,qualified,Qualified
+LIM362,2018,qualified,Qualified
+LIM362,2019,qualified,Qualified
+LIM362,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM362,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM362,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM362,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM362,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM362,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM366,2018,qualified,Qualified
+LIM366,2019,qualified,Qualified
+LIM366,2020,qualified,Qualified
+LIM366,2021,outstanding,Outstanding
+LIM366,2022,qualified,Qualified
+LIM366,2023,qualified,Qualified
+LIM366,2024,qualified,Qualified
+LIM366,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM367,2018,adverse,Adverse opinion
+LIM367,2019,outstanding,Outstanding
+LIM367,2020,adverse,Adverse opinion
+LIM367,2021,qualified,Qualified
+LIM367,2022,qualified,Qualified
+LIM367,2023,qualified,Qualified
+LIM367,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM367,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM368,2018,disclaimer,Disclaimer of opinion
+LIM368,2019,disclaimer,Disclaimer of opinion
+LIM368,2020,qualified,Qualified
+LIM368,2021,qualified,Qualified
+LIM368,2022,qualified,Qualified
+LIM368,2023,adverse,Adverse opinion
+LIM368,2024,qualified,Qualified
+LIM368,2025,qualified,Qualified
+LIM471,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM471,2019,qualified,Qualified
+LIM471,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM471,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM471,2022,qualified,Qualified
+LIM471,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM471,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM471,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM472,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM472,2019,qualified,Qualified
+LIM472,2020,qualified,Qualified
+LIM472,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM472,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM472,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM472,2024,qualified,Qualified
+LIM472,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM473,2018,qualified,Qualified
+LIM473,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM473,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM473,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM473,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM473,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM473,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM473,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM476,2018,qualified,Qualified
+LIM476,2019,qualified,Qualified
+LIM476,2020,qualified,Qualified
+LIM476,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM476,2022,qualified,Qualified
+LIM476,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM476,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+LIM476,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MAN,2018,qualified,Qualified
+MAN,2019,qualified,Qualified
+MAN,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MAN,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MAN,2022,qualified,Qualified
+MAN,2023,qualified,Qualified
+MAN,2024,qualified,Qualified
+MAN,2025,qualified,Qualified
+MP301,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP301,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP301,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP301,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP301,2022,qualified,Qualified
+MP301,2023,qualified,Qualified
+MP301,2024,qualified,Qualified
+MP301,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP302,2018,adverse,Adverse opinion
+MP302,2019,adverse,Adverse opinion
+MP302,2020,adverse,Adverse opinion
+MP302,2021,qualified,Qualified
+MP302,2022,qualified,Qualified
+MP302,2023,qualified,Qualified
+MP302,2024,qualified,Qualified
+MP302,2025,qualified,Qualified
+MP303,2018,qualified,Qualified
+MP303,2019,qualified,Qualified
+MP303,2020,qualified,Qualified
+MP303,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP303,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP303,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP303,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP303,2025,qualified,Qualified
+MP304,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP304,2019,disclaimer,Disclaimer of opinion
+MP304,2020,disclaimer,Disclaimer of opinion
+MP304,2021,qualified,Qualified
+MP304,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP304,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP304,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP304,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP305,2018,qualified,Qualified
+MP305,2019,disclaimer,Disclaimer of opinion
+MP305,2020,disclaimer,Disclaimer of opinion
+MP305,2021,disclaimer,Disclaimer of opinion
+MP305,2022,disclaimer,Disclaimer of opinion
+MP305,2023,qualified,Qualified
+MP305,2024,qualified,Qualified
+MP305,2025,qualified,Qualified
+MP306,2018,qualified,Qualified
+MP306,2019,disclaimer,Disclaimer of opinion
+MP306,2020,disclaimer,Disclaimer of opinion
+MP306,2021,disclaimer,Disclaimer of opinion
+MP306,2022,qualified,Qualified
+MP306,2023,qualified,Qualified
+MP306,2024,qualified,Qualified
+MP306,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP307,2018,disclaimer,Disclaimer of opinion
+MP307,2019,outstanding,Outstanding
+MP307,2020,disclaimer,Disclaimer of opinion
+MP307,2021,qualified,Qualified
+MP307,2022,qualified,Qualified
+MP307,2023,qualified,Qualified
+MP307,2024,qualified,Qualified
+MP307,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP311,2018,qualified,Qualified
+MP311,2019,disclaimer,Disclaimer of opinion
+MP311,2020,qualified,Qualified
+MP311,2021,qualified,Qualified
+MP311,2022,qualified,Qualified
+MP311,2023,qualified,Qualified
+MP311,2024,qualified,Qualified
+MP311,2025,qualified,Qualified
+MP312,2018,qualified,Qualified
+MP312,2019,qualified,Qualified
+MP312,2020,qualified,Qualified
+MP312,2021,qualified,Qualified
+MP312,2022,qualified,Qualified
+MP312,2023,qualified,Qualified
+MP312,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP312,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP313,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP313,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP313,2020,unqualified,Unqualified - No findings
+MP313,2021,unqualified,Unqualified - No findings
+MP313,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP313,2023,qualified,Qualified
+MP313,2024,qualified,Qualified
+MP313,2025,qualified,Qualified
+MP314,2018,qualified,Qualified
+MP314,2019,adverse,Adverse opinion
+MP314,2020,adverse,Adverse opinion
+MP314,2021,adverse,Adverse opinion
+MP314,2022,adverse,Adverse opinion
+MP314,2023,adverse,Adverse opinion
+MP314,2024,qualified,Qualified
+MP314,2025,qualified,Qualified
+MP315,2018,qualified,Qualified
+MP315,2019,qualified,Qualified
+MP315,2020,qualified,Qualified
+MP315,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP315,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP315,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP315,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP315,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP316,2018,adverse,Adverse opinion
+MP316,2019,outstanding,Outstanding
+MP316,2020,disclaimer,Disclaimer of opinion
+MP316,2021,disclaimer,Disclaimer of opinion
+MP316,2022,qualified,Qualified
+MP316,2023,qualified,Qualified
+MP316,2024,qualified,Qualified
+MP316,2025,qualified,Qualified
+MP321,2018,qualified,Qualified
+MP321,2019,qualified,Qualified
+MP321,2020,qualified,Qualified
+MP321,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP321,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP321,2023,qualified,Qualified
+MP321,2024,qualified,Qualified
+MP321,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP324,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP324,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP324,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP324,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP324,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP324,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP324,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP324,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP325,2018,qualified,Qualified
+MP325,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP325,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP325,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP325,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP325,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP325,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP325,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP326,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP326,2019,qualified,Qualified
+MP326,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP326,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP326,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP326,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP326,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+MP326,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC061,2018,qualified,Qualified
+NC061,2019,qualified,Qualified
+NC061,2020,qualified,Qualified
+NC061,2021,qualified,Qualified
+NC061,2022,qualified,Qualified
+NC061,2023,qualified,Qualified
+NC061,2024,qualified,Qualified
+NC061,2025,qualified,Qualified
+NC062,2018,qualified,Qualified
+NC062,2019,qualified,Qualified
+NC062,2020,qualified,Qualified
+NC062,2021,outstanding,Outstanding
+NC062,2022,qualified,Qualified
+NC062,2023,qualified,Qualified
+NC062,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC062,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC064,2018,qualified,Qualified
+NC064,2019,disclaimer,Disclaimer of opinion
+NC064,2020,qualified,Qualified
+NC064,2021,qualified,Qualified
+NC064,2022,qualified,Qualified
+NC064,2023,qualified,Qualified
+NC064,2024,qualified,Qualified
+NC064,2025,disclaimer,Disclaimer of opinion
+NC065,2018,qualified,Qualified
+NC065,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC065,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC065,2021,outstanding,Outstanding
+NC065,2022,unqualified,Unqualified - No findings
+NC065,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC065,2024,qualified,Qualified
+NC065,2025,qualified,Qualified
+NC066,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC066,2019,qualified,Qualified
+NC066,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC066,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC066,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC066,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC066,2024,qualified,Qualified
+NC066,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC067,2018,qualified,Qualified
+NC067,2019,qualified,Qualified
+NC067,2020,qualified,Qualified
+NC067,2021,qualified,Qualified
+NC067,2022,qualified,Qualified
+NC067,2023,qualified,Qualified
+NC067,2024,qualified,Qualified
+NC067,2025,qualified,Qualified
+NC071,2018,qualified,Qualified
+NC071,2019,qualified,Qualified
+NC071,2020,qualified,Qualified
+NC071,2021,qualified,Qualified
+NC071,2022,qualified,Qualified
+NC071,2023,qualified,Qualified
+NC071,2024,qualified,Qualified
+NC071,2025,qualified,Qualified
+NC072,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC072,2019,qualified,Qualified
+NC072,2020,qualified,Qualified
+NC072,2021,qualified,Qualified
+NC072,2022,qualified,Qualified
+NC072,2023,qualified,Qualified
+NC072,2024,qualified,Qualified
+NC072,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC073,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC073,2019,qualified,Qualified
+NC073,2020,qualified,Qualified
+NC073,2021,qualified,Qualified
+NC073,2022,qualified,Qualified
+NC073,2023,qualified,Qualified
+NC073,2024,qualified,Qualified
+NC073,2025,qualified,Qualified
+NC074,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC074,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC074,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC074,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC074,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC074,2023,outstanding,Outstanding
+NC074,2024,disclaimer,Disclaimer of opinion
+NC074,2025,qualified,Qualified
+NC075,2018,outstanding,Outstanding
+NC075,2019,outstanding,Outstanding
+NC075,2020,disclaimer,Disclaimer of opinion
+NC075,2021,outstanding,Outstanding
+NC075,2022,disclaimer,Disclaimer of opinion
+NC075,2023,qualified,Qualified
+NC075,2024,qualified,Qualified
+NC075,2025,qualified,Qualified
+NC076,2018,qualified,Qualified
+NC076,2019,qualified,Qualified
+NC076,2020,qualified,Qualified
+NC076,2021,qualified,Qualified
+NC076,2022,qualified,Qualified
+NC076,2023,qualified,Qualified
+NC076,2024,qualified,Qualified
+NC076,2025,qualified,Qualified
+NC077,2018,qualified,Qualified
+NC077,2019,qualified,Qualified
+NC077,2020,qualified,Qualified
+NC077,2021,qualified,Qualified
+NC077,2022,qualified,Qualified
+NC077,2023,qualified,Qualified
+NC077,2024,qualified,Qualified
+NC077,2025,qualified,Qualified
+NC078,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC078,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC078,2020,qualified,Qualified
+NC078,2021,qualified,Qualified
+NC078,2022,qualified,Qualified
+NC078,2023,qualified,Qualified
+NC078,2024,qualified,Qualified
+NC078,2025,qualified,Qualified
+NC082,2018,qualified,Qualified
+NC082,2019,disclaimer,Disclaimer of opinion
+NC082,2020,disclaimer,Disclaimer of opinion
+NC082,2021,outstanding,Outstanding
+NC082,2022,qualified,Qualified
+NC082,2023,outstanding,Outstanding
+NC082,2024,qualified,Qualified
+NC082,2025,qualified,Qualified
+NC084,2018,disclaimer,Disclaimer of opinion
+NC084,2019,disclaimer,Disclaimer of opinion
+NC084,2020,disclaimer,Disclaimer of opinion
+NC084,2021,outstanding,Outstanding
+NC084,2022,disclaimer,Disclaimer of opinion
+NC084,2023,disclaimer,Disclaimer of opinion
+NC084,2024,disclaimer,Disclaimer of opinion
+NC084,2025,qualified,Qualified
+NC085,2018,disclaimer,Disclaimer of opinion
+NC085,2019,outstanding,Outstanding
+NC085,2020,qualified,Qualified
+NC085,2021,qualified,Qualified
+NC085,2022,qualified,Qualified
+NC085,2023,qualified,Qualified
+NC085,2024,disclaimer,Disclaimer of opinion
+NC085,2025,qualified,Qualified
+NC086,2018,disclaimer,Disclaimer of opinion
+NC086,2019,disclaimer,Disclaimer of opinion
+NC086,2020,qualified,Qualified
+NC086,2021,outstanding,Outstanding
+NC086,2022,disclaimer,Disclaimer of opinion
+NC086,2023,qualified,Qualified
+NC086,2024,qualified,Qualified
+NC086,2025,qualified,Qualified
+NC087,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC087,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC087,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC087,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC087,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC087,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC087,2024,qualified,Qualified
+NC087,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC091,2018,qualified,Qualified
+NC091,2019,qualified,Qualified
+NC091,2020,qualified,Qualified
+NC091,2021,qualified,Qualified
+NC091,2022,qualified,Qualified
+NC091,2023,qualified,Qualified
+NC091,2024,qualified,Qualified
+NC091,2025,qualified,Qualified
+NC092,2018,disclaimer,Disclaimer of opinion
+NC092,2019,disclaimer,Disclaimer of opinion
+NC092,2020,qualified,Qualified
+NC092,2021,qualified,Qualified
+NC092,2022,qualified,Qualified
+NC092,2023,qualified,Qualified
+NC092,2024,qualified,Qualified
+NC092,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC093,2018,qualified,Qualified
+NC093,2019,qualified,Qualified
+NC093,2020,qualified,Qualified
+NC093,2021,qualified,Qualified
+NC093,2022,qualified,Qualified
+NC093,2023,qualified,Qualified
+NC093,2024,qualified,Qualified
+NC093,2025,qualified,Qualified
+NC094,2018,outstanding,Outstanding
+NC094,2019,outstanding,Outstanding
+NC094,2020,disclaimer,Disclaimer of opinion
+NC094,2021,outstanding,Outstanding
+NC094,2022,qualified,Qualified
+NC094,2023,outstanding,Outstanding
+NC094,2024,qualified,Qualified
+NC094,2025,qualified,Qualified
+NC451,2018,disclaimer,Disclaimer of opinion
+NC451,2019,disclaimer,Disclaimer of opinion
+NC451,2020,disclaimer,Disclaimer of opinion
+NC451,2021,outstanding,Outstanding
+NC451,2022,disclaimer,Disclaimer of opinion
+NC451,2023,disclaimer,Disclaimer of opinion
+NC451,2024,qualified,Qualified
+NC451,2025,qualified,Qualified
+NC452,2018,qualified,Qualified
+NC452,2019,outstanding,Outstanding
+NC452,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC452,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC452,2022,qualified,Qualified
+NC452,2023,qualified,Qualified
+NC452,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC452,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC453,2018,disclaimer,Disclaimer of opinion
+NC453,2019,qualified,Qualified
+NC453,2020,qualified,Qualified
+NC453,2021,qualified,Qualified
+NC453,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC453,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC453,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NC453,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NMA,2018,qualified,Qualified
+NMA,2019,outstanding,Outstanding
+NMA,2020,qualified,Qualified
+NMA,2021,qualified,Qualified
+NMA,2022,qualified,Qualified
+NMA,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NMA,2024,qualified,Qualified
+NMA,2025,qualified,Qualified
+NW371,2018,qualified,Qualified
+NW371,2019,qualified,Qualified
+NW371,2020,qualified,Qualified
+NW371,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NW371,2022,qualified,Qualified
+NW371,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NW371,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NW371,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NW372,2018,disclaimer,Disclaimer of opinion
+NW372,2019,disclaimer,Disclaimer of opinion
+NW372,2020,disclaimer,Disclaimer of opinion
+NW372,2021,disclaimer,Disclaimer of opinion
+NW372,2022,disclaimer,Disclaimer of opinion
+NW372,2023,adverse,Adverse opinion
+NW372,2024,qualified,Qualified
+NW372,2025,qualified,Qualified
+NW373,2018,qualified,Qualified
+NW373,2019,qualified,Qualified
+NW373,2020,disclaimer,Disclaimer of opinion
+NW373,2021,qualified,Qualified
+NW373,2022,qualified,Qualified
+NW373,2023,qualified,Qualified
+NW373,2024,qualified,Qualified
+NW373,2025,qualified,Qualified
+NW374,2018,disclaimer,Disclaimer of opinion
+NW374,2019,disclaimer,Disclaimer of opinion
+NW374,2020,disclaimer,Disclaimer of opinion
+NW374,2021,disclaimer,Disclaimer of opinion
+NW374,2022,disclaimer,Disclaimer of opinion
+NW374,2023,qualified,Qualified
+NW374,2024,qualified,Qualified
+NW374,2025,qualified,Qualified
+NW375,2018,disclaimer,Disclaimer of opinion
+NW375,2019,qualified,Qualified
+NW375,2020,qualified,Qualified
+NW375,2021,qualified,Qualified
+NW375,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NW375,2023,qualified,Qualified
+NW375,2024,qualified,Qualified
+NW375,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NW381,2018,qualified,Qualified
+NW381,2019,disclaimer,Disclaimer of opinion
+NW381,2020,disclaimer,Disclaimer of opinion
+NW381,2021,disclaimer,Disclaimer of opinion
+NW381,2022,disclaimer,Disclaimer of opinion
+NW381,2023,disclaimer,Disclaimer of opinion
+NW381,2024,disclaimer,Disclaimer of opinion
+NW381,2025,qualified,Qualified
+NW382,2018,qualified,Qualified
+NW382,2019,qualified,Qualified
+NW382,2020,qualified,Qualified
+NW382,2021,qualified,Qualified
+NW382,2022,qualified,Qualified
+NW382,2023,qualified,Qualified
+NW382,2024,qualified,Qualified
+NW382,2025,qualified,Qualified
+NW383,2018,disclaimer,Disclaimer of opinion
+NW383,2019,disclaimer,Disclaimer of opinion
+NW383,2020,qualified,Qualified
+NW383,2021,qualified,Qualified
+NW383,2022,qualified,Qualified
+NW383,2023,qualified,Qualified
+NW383,2024,qualified,Qualified
+NW383,2025,qualified,Qualified
+NW384,2018,disclaimer,Disclaimer of opinion
+NW384,2019,disclaimer,Disclaimer of opinion
+NW384,2020,disclaimer,Disclaimer of opinion
+NW384,2021,outstanding,Outstanding
+NW384,2022,outstanding,Outstanding
+NW384,2023,outstanding,Outstanding
+NW384,2024,disclaimer,Disclaimer of opinion
+NW384,2025,disclaimer,Disclaimer of opinion
+NW385,2018,disclaimer,Disclaimer of opinion
+NW385,2019,disclaimer,Disclaimer of opinion
+NW385,2020,disclaimer,Disclaimer of opinion
+NW385,2021,outstanding,Outstanding
+NW385,2022,qualified,Qualified
+NW385,2023,qualified,Qualified
+NW385,2024,qualified,Qualified
+NW385,2025,qualified,Qualified
+NW392,2018,disclaimer,Disclaimer of opinion
+NW392,2019,outstanding,Outstanding
+NW392,2020,disclaimer,Disclaimer of opinion
+NW392,2021,disclaimer,Disclaimer of opinion
+NW392,2022,disclaimer,Disclaimer of opinion
+NW392,2023,adverse,Adverse opinion
+NW392,2024,qualified,Qualified
+NW392,2025,qualified,Qualified
+NW393,2018,disclaimer,Disclaimer of opinion
+NW393,2019,outstanding,Outstanding
+NW393,2020,disclaimer,Disclaimer of opinion
+NW393,2021,disclaimer,Disclaimer of opinion
+NW393,2022,disclaimer,Disclaimer of opinion
+NW393,2023,outstanding,Outstanding
+NW393,2024,adverse,Adverse opinion
+NW393,2025,qualified,Qualified
+NW394,2018,qualified,Qualified
+NW394,2019,outstanding,Outstanding
+NW394,2020,disclaimer,Disclaimer of opinion
+NW394,2021,disclaimer,Disclaimer of opinion
+NW394,2022,qualified,Qualified
+NW394,2023,qualified,Qualified
+NW394,2024,qualified,Qualified
+NW394,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NW396,2018,disclaimer,Disclaimer of opinion
+NW396,2019,disclaimer,Disclaimer of opinion
+NW396,2020,disclaimer,Disclaimer of opinion
+NW396,2021,qualified,Qualified
+NW396,2022,disclaimer,Disclaimer of opinion
+NW396,2023,disclaimer,Disclaimer of opinion
+NW396,2024,disclaimer,Disclaimer of opinion
+NW396,2025,adverse,Adverse opinion
+NW397,2018,disclaimer,Disclaimer of opinion
+NW397,2019,qualified,Qualified
+NW397,2020,qualified,Qualified
+NW397,2021,qualified,Qualified
+NW397,2022,qualified,Qualified
+NW397,2023,qualified,Qualified
+NW397,2024,adverse,Adverse opinion
+NW397,2025,adverse,Adverse opinion
+NW403,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NW403,2019,qualified,Qualified
+NW403,2020,qualified,Qualified
+NW403,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NW403,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NW403,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+NW403,2024,qualified,Qualified
+NW403,2025,qualified,Qualified
+NW404,2018,disclaimer,Disclaimer of opinion
+NW404,2019,disclaimer,Disclaimer of opinion
+NW404,2020,disclaimer,Disclaimer of opinion
+NW404,2021,disclaimer,Disclaimer of opinion
+NW404,2022,disclaimer,Disclaimer of opinion
+NW404,2023,disclaimer,Disclaimer of opinion
+NW404,2024,adverse,Adverse opinion
+NW404,2025,adverse,Adverse opinion
+NW405,2018,qualified,Qualified
+NW405,2019,qualified,Qualified
+NW405,2020,qualified,Qualified
+NW405,2021,qualified,Qualified
+NW405,2022,qualified,Qualified
+NW405,2023,qualified,Qualified
+NW405,2024,qualified,Qualified
+NW405,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+TSH,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+TSH,2019,outstanding,Outstanding
+TSH,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+TSH,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+TSH,2022,adverse,Adverse opinion
+TSH,2023,qualified,Qualified
+TSH,2024,qualified,Qualified
+TSH,2025,qualified,Qualified
+WC011,2018,unqualified,Unqualified - No findings
+WC011,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC011,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC011,2021,unqualified,Unqualified - No findings
+WC011,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC011,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC011,2024,unqualified,Unqualified - No findings
+WC011,2025,unqualified,Unqualified - No findings
+WC012,2018,unqualified,Unqualified - No findings
+WC012,2019,unqualified,Unqualified - No findings
+WC012,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC012,2021,unqualified,Unqualified - No findings
+WC012,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC012,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC012,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC012,2025,unqualified,Unqualified - No findings
+WC013,2018,unqualified,Unqualified - No findings
+WC013,2019,unqualified,Unqualified - No findings
+WC013,2020,unqualified,Unqualified - No findings
+WC013,2021,unqualified,Unqualified - No findings
+WC013,2022,unqualified,Unqualified - No findings
+WC013,2023,unqualified,Unqualified - No findings
+WC013,2024,unqualified,Unqualified - No findings
+WC013,2025,unqualified,Unqualified - No findings
+WC014,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC014,2019,unqualified,Unqualified - No findings
+WC014,2020,unqualified,Unqualified - No findings
+WC014,2021,unqualified,Unqualified - No findings
+WC014,2022,unqualified,Unqualified - No findings
+WC014,2023,unqualified,Unqualified - No findings
+WC014,2024,unqualified,Unqualified - No findings
+WC014,2025,unqualified,Unqualified - No findings
+WC015,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC015,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC015,2020,unqualified,Unqualified - No findings
+WC015,2021,unqualified,Unqualified - No findings
+WC015,2022,unqualified,Unqualified - No findings
+WC015,2023,unqualified,Unqualified - No findings
+WC015,2024,unqualified,Unqualified - No findings
+WC015,2025,unqualified,Unqualified - No findings
+WC022,2018,unqualified,Unqualified - No findings
+WC022,2019,unqualified,Unqualified - No findings
+WC022,2020,unqualified,Unqualified - No findings
+WC022,2021,unqualified,Unqualified - No findings
+WC022,2022,unqualified,Unqualified - No findings
+WC022,2023,unqualified,Unqualified - No findings
+WC022,2024,unqualified,Unqualified - No findings
+WC022,2025,unqualified,Unqualified - No findings
+WC023,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC023,2019,unqualified,Unqualified - No findings
+WC023,2020,unqualified,Unqualified - No findings
+WC023,2021,unqualified,Unqualified - No findings
+WC023,2022,unqualified,Unqualified - No findings
+WC023,2023,unqualified,Unqualified - No findings
+WC023,2024,unqualified,Unqualified - No findings
+WC023,2025,unqualified,Unqualified - No findings
+WC024,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC024,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC024,2020,unqualified,Unqualified - No findings
+WC024,2021,unqualified,Unqualified - No findings
+WC024,2022,unqualified,Unqualified - No findings
+WC024,2023,unqualified,Unqualified - No findings
+WC024,2024,unqualified,Unqualified - No findings
+WC024,2025,unqualified,Unqualified - No findings
+WC025,2018,unqualified,Unqualified - No findings
+WC025,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC025,2020,unqualified,Unqualified - No findings
+WC025,2021,unqualified,Unqualified - No findings
+WC025,2022,unqualified,Unqualified - No findings
+WC025,2023,unqualified,Unqualified - No findings
+WC025,2024,unqualified,Unqualified - No findings
+WC025,2025,unqualified,Unqualified - No findings
+WC026,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC026,2019,unqualified,Unqualified - No findings
+WC026,2020,unqualified,Unqualified - No findings
+WC026,2021,unqualified,Unqualified - No findings
+WC026,2022,unqualified,Unqualified - No findings
+WC026,2023,unqualified,Unqualified - No findings
+WC026,2024,unqualified,Unqualified - No findings
+WC026,2025,unqualified,Unqualified - No findings
+WC031,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC031,2019,unqualified,Unqualified - No findings
+WC031,2020,unqualified,Unqualified - No findings
+WC031,2021,unqualified,Unqualified - No findings
+WC031,2022,unqualified,Unqualified - No findings
+WC031,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC031,2024,qualified,Qualified
+WC031,2025,qualified,Qualified
+WC032,2018,unqualified,Unqualified - No findings
+WC032,2019,unqualified,Unqualified - No findings
+WC032,2020,unqualified,Unqualified - No findings
+WC032,2021,unqualified,Unqualified - No findings
+WC032,2022,unqualified,Unqualified - No findings
+WC032,2023,unqualified,Unqualified - No findings
+WC032,2024,unqualified,Unqualified - No findings
+WC032,2025,unqualified,Unqualified - No findings
+WC033,2018,unqualified,Unqualified - No findings
+WC033,2019,unqualified,Unqualified - No findings
+WC033,2020,unqualified,Unqualified - No findings
+WC033,2021,unqualified,Unqualified - No findings
+WC033,2022,unqualified,Unqualified - No findings
+WC033,2023,unqualified,Unqualified - No findings
+WC033,2024,unqualified,Unqualified - No findings
+WC033,2025,unqualified,Unqualified - No findings
+WC034,2018,unqualified,Unqualified - No findings
+WC034,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC034,2020,unqualified,Unqualified - No findings
+WC034,2021,unqualified,Unqualified - No findings
+WC034,2022,unqualified,Unqualified - No findings
+WC034,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC034,2024,unqualified,Unqualified - No findings
+WC034,2025,unqualified,Unqualified - No findings
+WC041,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC041,2019,outstanding,Outstanding
+WC041,2020,qualified,Qualified
+WC041,2021,outstanding,Outstanding
+WC041,2022,disclaimer,Disclaimer of opinion
+WC041,2023,outstanding,Outstanding
+WC041,2024,disclaimer,Disclaimer of opinion
+WC041,2025,disclaimer,Disclaimer of opinion
+WC042,2018,unqualified,Unqualified - No findings
+WC042,2019,unqualified,Unqualified - No findings
+WC042,2020,unqualified,Unqualified - No findings
+WC042,2021,unqualified,Unqualified - No findings
+WC042,2022,unqualified,Unqualified - No findings
+WC042,2023,unqualified,Unqualified - No findings
+WC042,2024,unqualified,Unqualified - No findings
+WC042,2025,unqualified,Unqualified - No findings
+WC043,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC043,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC043,2020,unqualified,Unqualified - No findings
+WC043,2021,unqualified,Unqualified - No findings
+WC043,2022,unqualified,Unqualified - No findings
+WC043,2023,unqualified,Unqualified - No findings
+WC043,2024,unqualified,Unqualified - No findings
+WC043,2025,unqualified,Unqualified - No findings
+WC044,2018,qualified,Qualified
+WC044,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC044,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC044,2021,unqualified,Unqualified - No findings
+WC044,2022,unqualified,Unqualified - No findings
+WC044,2023,unqualified,Unqualified - No findings
+WC044,2024,unqualified,Unqualified - No findings
+WC044,2025,unqualified,Unqualified - No findings
+WC045,2018,qualified,Qualified
+WC045,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC045,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC045,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC045,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC045,2023,unqualified,Unqualified - No findings
+WC045,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC045,2025,unqualified,Unqualified - No findings
+WC047,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC047,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC047,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC047,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC047,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC047,2023,unqualified,Unqualified - No findings
+WC047,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC047,2025,qualified,Qualified
+WC048,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC048,2019,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC048,2020,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC048,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC048,2022,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC048,2023,qualified,Qualified
+WC048,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC048,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC051,2018,qualified,Qualified
+WC051,2019,qualified,Qualified
+WC051,2020,qualified,Qualified
+WC051,2021,outstanding,Outstanding
+WC051,2022,adverse,Adverse opinion
+WC051,2023,adverse,Adverse opinion
+WC051,2024,adverse,Adverse opinion
+WC051,2025,adverse,Adverse opinion
+WC052,2018,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC052,2019,unqualified,Unqualified - No findings
+WC052,2020,unqualified,Unqualified - No findings
+WC052,2021,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC052,2022,unqualified,Unqualified - No findings
+WC052,2023,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC052,2024,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
+WC052,2025,qualified,Qualified
+WC053,2018,qualified,Qualified
+WC053,2019,qualified,Qualified
+WC053,2020,disclaimer,Disclaimer of opinion
+WC053,2021,outstanding,Outstanding
+WC053,2022,qualified,Qualified
+WC053,2023,qualified,Qualified
+WC053,2024,qualified,Qualified
+WC053,2025,unqualified_emphasis_of_matter,Unqualified - Emphasis of Matter items
