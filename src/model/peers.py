@@ -208,8 +208,7 @@ def build_peer_groups(muni: pd.DataFrame):
                     "districts are compared by water-services-authority status.")
                 assign = "full"
             else:
-                steps = ", ".join(f"{p[0]} {p[1].replace('-', ' ')} than the {tier[i]} median" if p[0] != "growth"
-                                  else f"growth {p[1].replace('-', ' ')} than the {tier[i]} median"
+                steps = ", ".join(f"{p[0]} {p[1].split('-')[0]} than the {tier[i]} median"
                                   for p in g["path"])
                 basis = (f"MIIF category {tier[i]} ({TIER_NAME[tier[i]]}); " +
                          (f"compared with {tname} that are {steps}." if steps else

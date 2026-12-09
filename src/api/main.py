@@ -183,7 +183,7 @@ def create_app(db_path: Path | str | None = None, auto_build: bool = True,
                              "p75": r.pop("p75"), "min": r.pop("peer_min"), "max": r.pop("peer_max")}
             flags = q(c, """SELECT f.*, d.label AS ratio_label FROM flags f
                             LEFT JOIN ratio_defs d ON d.ratio_id = f.ratio_id
-                            WHERE f.demarcation_code=? ORDER BY f.severity DESC""", (code,))
+                            WHERE f.demarcation_code=? ORDER BY (f.flag_type = 'red_flag') DESC, f.severity DESC""", (code,))
             audit = q(c, "SELECT * FROM audit_opinions WHERE demarcation_code=? ORDER BY financial_year_end DESC", (code,))
             missing = q(c, "SELECT * FROM missing_data_log WHERE demarcation_code=?", (code,))
             peers = q(c, """SELECT demarcation_code AS code, name, population_2022, area_km2
@@ -234,7 +234,7 @@ def create_app(db_path: Path | str | None = None, auto_build: bool = True,
                  LEFT JOIN peer_stats s ON s.peer_group_id = e.peer_group_id AND s.ratio_id = f.ratio_id"""
         if where:
             sql += " WHERE " + " AND ".join(where)
-        sql += " ORDER BY f.severity DESC"
+        sql += " ORDER BY (f.flag_type = 'red_flag') DESC, f.severity DESC"
         if limit and limit > 0:
             sql += f" LIMIT {int(limit)}"
         with conn() as c:
@@ -276,6 +276,8 @@ def create_app(db_path: Path | str | None = None, auto_build: bool = True,
             target = (dist / path).resolve()
             if path and target.is_file() and dist.resolve() in target.parents:
                 return FileResponse(target)
+            if path.startswith("assets/"):
+                raise HTTPException(404)  # missing static asset: don't mask it with index.html
             if index.exists():
                 return FileResponse(index)
             raise HTTPException(404)

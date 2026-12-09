@@ -6,7 +6,7 @@ import { fmtNumber, fmtValue, isNum, FLAG_LABEL } from './format.js';
 export default function Flags({ meta, municipalities }) {
   const [f, setF] = useState({ flag_type: '', ratio_id: '', province: '', peer_group: '', min_severity: '' });
   const set = (k) => (e) => setF((s) => ({ ...s, [k]: e.target.value }));
-  const state = useAsync(() => api.flags({ ...f, limit: 1000 }), [f.flag_type, f.ratio_id, f.province, f.peer_group, f.min_severity]);
+  const state = useAsync(() => api.flags({ ...f, limit: 0 }), [f.flag_type, f.ratio_id, f.province, f.peer_group, f.min_severity]);
   const provinces = [...new Set(municipalities.map((m) => m.province).filter(Boolean))].sort();
   const ratioDefs = meta?.ratio_defs || [];
   const unitOf = (id) => ratioDefs.find((r) => r.ratio_id === id)?.unit;

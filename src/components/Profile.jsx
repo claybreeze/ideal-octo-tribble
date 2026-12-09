@@ -3,7 +3,7 @@ import { api } from '../web/api.js';
 import { useAsync, Async, Provisional, Badge, NoData, navigate } from './common.jsx';
 import MunicipalitySelector from './MunicipalitySelector.jsx';
 import RangeBar, { RangeLegend } from './RangeBar.jsx';
-import { fmtNumber, fmtValue, fmtPct, isNum, ordinal, FAMILY_ORDER, FAMILY_LABEL, FLAG_LABEL, normText, NO_DATA } from './format.js';
+import { fmtNumber, fmtValue, fmtPct, isNum, ordinal, FAMILY_ORDER, FAMILY_LABEL, FLAG_LABEL, normText, NO_DATA, unitKind } from './format.js';
 
 const Stat = ({ label, children }) => (
   <div className="stat"><dt>{label}</dt><dd>{children}</dd></div>
@@ -47,7 +47,7 @@ function NormCell({ r }) {
   return (
     <div>
       <span className={outside ? 'norm-out' : ''}>{t}</span>
-      {isNum(r.norm_gap) && <div className="small">{outside ? `Outside norm by ${fmtValue(r.norm_gap, r.unit)}` : 'Within norm'}</div>}
+      {isNum(r.norm_gap) && <div className="small">{outside ? `Outside norm by ${unitKind(r.unit) === 'pct' ? `${fmtNumber(r.norm_gap, 1)} percentage points` : fmtValue(r.norm_gap, r.unit)}` : 'Within norm'}</div>}
       {r.norm_source && <div className="muted small">{r.norm_source}</div>}
     </div>
   );
