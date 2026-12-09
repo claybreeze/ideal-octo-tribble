@@ -1,0 +1,156 @@
+[
+  {
+    "dataset": "municipalities_register",
+    "source_name": "Municipal Money - municipalities cube",
+    "url": "https://municipaldata.treasury.gov.za/api/cubes/municipalities/facts",
+    "publisher": "National Treasury (Municipal Money / OpenUp)",
+    "retrieved_at": "2026-12-09T06:24:56+00:00",
+    "source_last_updated": "2026-10-22T15:54",
+    "method": "api",
+    "licence_note": "National Treasury open data; see municipaldata.treasury.gov.za for terms of use / attribution.",
+    "caveats": "The cube's measure named 'area' is POPULATION (column population), not km2 - renamed treasury_population and used only for cross-checks. Register holds 292 entities incl. 35 disestablished local municipalities (no status field in source; status derived from the current-municipality list)."
+  },
+  {
+    "dataset": "census_2022_factsheet",
+    "source_name": "Census 2022 Municipal Fact Sheet (Report 03-01-82)",
+    "url": "https://census.statssa.gov.za/assets/documents/2022/Census_2022_Municipal_factsheet-Web.pdf",
+    "publisher": "Statistics South Africa",
+    "retrieved_at": "2026-12-09T06:19:32+00:00",
+    "source_last_updated": null,
+    "method": "pdf_parse",
+    "licence_note": "Stats SA publication - cite Statistics South Africa, Census 2022; confirm re-use terms on statssa.gov.za.",
+    "caveats": "Figures are on 2022 (MDB 2018/2021) boundaries. Population 2011 is re-based to those boundaries. Growth is exponential % p.a. as published (not recomputed). Households are not published: households_2022 = population_2022 / avg_household_size_2022 (derived; avg size is rounded to 1 decimal so households carry up to ~1.5% rounding error). Metros/districts matched to Treasury codes by name (52/52 matched). Pages parsed: [6, 7, 8, 9, 10, 11, 12, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34]."
+  },
+  {
+    "dataset": "wikipedia_municipality_list",
+    "source_name": "Wikipedia - List of municipalities in South Africa",
+    "url": "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_municipalities_in_South_Africa&prop=text&format=json&formatversion=2",
+    "publisher": "Wikipedia contributors",
+    "retrieved_at": "2026-12-09T06:25:35+00:00",
+    "source_last_updated": null,
+    "method": "html_scrape",
+    "licence_note": "CC BY-SA 4.0 (Wikipedia).",
+    "caveats": "Secondary source. Used (a) to define the 257 current municipalities, (b) as cross-check for area and Census 2022 population (>2% differences flagged), (c) as area fallback if the Municipal Money page fails."
+  },
+  {
+    "dataset": "area_km2_municipal_money",
+    "source_name": "Municipal Money municipality profile pages (embedded geography JSON)",
+    "url": "https://municipalmoney.gov.za/profiles/<geo_level>-<CODE>/ (redirects to canonical slug)",
+    "publisher": "National Treasury / OpenUp (Municipal Money); boundaries from the Municipal Demarcation Board",
+    "retrieved_at": "2026-12-09T06:28:15+00:00",
+    "source_last_updated": null,
+    "method": "html_scrape",
+    "licence_note": "National Treasury open data; see municipalmoney.gov.za for terms.",
+    "caveats": "square_kms read from the page's OWN geography object (not its ancestors'). Profile-page district square_kms are known to be wrong (West Coast shows 3,130 km2 vs ~31,000) so district area is NOT taken from the page."
+  },
+  {
+    "dataset": "aged_creditor_v2",
+    "source_name": "Municipal Money - aged_creditor_v2 cube (audited annual actuals)",
+    "url": "https://municipaldata.treasury.gov.za/api/cubes/aged_creditor_v2/aggregate",
+    "publisher": "National Treasury (Municipal Money / OpenUp)",
+    "retrieved_at": "2026-12-09T06:24:04+00:00",
+    "source_last_updated": "2026-12-08T09:37",
+    "method": "api",
+    "licence_note": "National Treasury open data; see municipaldata.treasury.gov.za for terms of use / attribution.",
+    "caveats": "amount_type=AUDA, period_length=year; FY = year the financial year ENDS (FY2025 = year to 30 Jun 2025). Specific item codes only (summing all items double counts subtotals): trade_creditors_total=1000. Reported zero/negative values for must-be-positive metrics are nulled and logged. Total of all creditor categories (item 1000), not only 'Trade Creditors' (0700); some municipalities report zero/negative totals (treated as missing)."
+  },
+  {
+    "dataset": "aged_debtor_v2",
+    "source_name": "Municipal Money - aged_debtor_v2 cube (audited annual actuals)",
+    "url": "https://municipaldata.treasury.gov.za/api/cubes/aged_debtor_v2/aggregate",
+    "publisher": "National Treasury (Municipal Money / OpenUp)",
+    "retrieved_at": "2026-12-09T06:24:03+00:00",
+    "source_last_updated": "2026-12-08T09:45",
+    "method": "api",
+    "licence_note": "National Treasury open data; see municipaldata.treasury.gov.za for terms of use / attribution.",
+    "caveats": "amount_type=AUDA, period_length=year; FY = year the financial year ENDS (FY2025 = year to 30 Jun 2025). Specific item codes only (summing all items double counts subtotals): consumer_debtors_total=2000. Reported zero/negative values for must-be-positive metrics are nulled and logged. Item 2000 with blank customer_group is the gross total; customer_group splits re-state the same total."
+  },
+  {
+    "dataset": "capital_v2",
+    "source_name": "Municipal Money - capital_v2 cube (audited annual actuals)",
+    "url": "https://municipaldata.treasury.gov.za/api/cubes/capital_v2/aggregate",
+    "publisher": "National Treasury (Municipal Money / OpenUp)",
+    "retrieved_at": "2026-12-09T06:24:08+00:00",
+    "source_last_updated": "2026-12-08T09:51",
+    "method": "api",
+    "licence_note": "National Treasury open data; see municipaldata.treasury.gov.za for terms of use / attribution.",
+    "caveats": "amount_type=AUDA, period_length=year; FY = year the financial year ENDS (FY2025 = year to 30 Jun 2025). Specific item codes only (summing all items double counts subtotals): capital_expenditure=NEW+RENEWAL+UPGRADING. Reported zero/negative values for must-be-positive metrics are nulled and logged. capex = NEW+RENEWAL+UPGRADING. AUDA figures for some municipality-years are corrupt (~R0); cash-flow payments for capital assets (cflow_v2 0310) used as flagged fallback when primary < 1% of it."
+  },
+  {
+    "dataset": "cflow_v2",
+    "source_name": "Municipal Money - cflow_v2 cube (audited annual actuals)",
+    "url": "https://municipaldata.treasury.gov.za/api/cubes/cflow_v2/aggregate",
+    "publisher": "National Treasury (Municipal Money / OpenUp)",
+    "retrieved_at": "2026-12-09T06:28:43+00:00",
+    "source_last_updated": "2026-12-08T09:51",
+    "method": "api",
+    "licence_note": "National Treasury open data; see municipaldata.treasury.gov.za for terms of use / attribution.",
+    "caveats": "amount_type=AUDA, period_length=year; FY = year the financial year ENDS (FY2025 = year to 30 Jun 2025). Specific item codes only (summing all items double counts subtotals): . Reported zero/negative values for must-be-positive metrics are nulled and logged. Used only as capex fallback (item 0310 'Capital assets' payments, sign flipped)."
+  },
+  {
+    "dataset": "financial_position_v2",
+    "source_name": "Municipal Money - financial_position_v2 cube (audited annual actuals)",
+    "url": "https://municipaldata.treasury.gov.za/api/cubes/financial_position_v2/aggregate",
+    "publisher": "National Treasury (Municipal Money / OpenUp)",
+    "retrieved_at": "2026-12-09T06:28:41+00:00",
+    "source_last_updated": "2026-12-08T09:51",
+    "method": "api",
+    "licence_note": "National Treasury open data; see municipaldata.treasury.gov.za for terms of use / attribution.",
+    "caveats": "amount_type=AUDA, period_length=year; FY = year the financial year ENDS (FY2025 = year to 30 Jun 2025). Specific item codes only (summing all items double counts subtotals): ppe_carrying_value=0230; cash_and_equivalents=0120. Reported zero/negative values for must-be-positive metrics are nulled and logged. Row labels of totals (0190/0310/0320...) are offset from the data in the source; only 0120 and 0230 are used."
+  },
+  {
+    "dataset": "incexp_v2",
+    "source_name": "Municipal Money - incexp_v2 cube (audited annual actuals)",
+    "url": "https://municipaldata.treasury.gov.za/api/cubes/incexp_v2/aggregate",
+    "publisher": "National Treasury (Municipal Money / OpenUp)",
+    "retrieved_at": "2026-12-09T06:28:39+00:00",
+    "source_last_updated": "2026-12-08T09:52",
+    "method": "api",
+    "licence_note": "National Treasury open data; see municipaldata.treasury.gov.za for terms of use / attribution.",
+    "caveats": "amount_type=AUDA, period_length=year; FY = year the financial year ENDS (FY2025 = year to 30 Jun 2025). Specific item codes only (summing all items double counts subtotals): total_operating_revenue=2900; total_operating_expenditure=4400; employee_related_costs=3100; councillor_remuneration=3200; service_charges_revenue=0300+0400+0500+0600; property_rates_revenue=1800; transfers_and_subsidies_revenue=2200; capital_transfers_revenue=4600+4700. Reported zero/negative values for must-be-positive metrics are nulled and logged. Total revenue (2900) excludes capital transfers; capital_transfers_revenue (4600+4700) is an extra metric."
+  },
+  {
+    "dataset": "repmaint_v2",
+    "source_name": "Municipal Money - repmaint_v2 cube (audited annual actuals)",
+    "url": "https://municipaldata.treasury.gov.za/api/cubes/repmaint_v2/aggregate",
+    "publisher": "National Treasury (Municipal Money / OpenUp)",
+    "retrieved_at": "2026-12-09T06:28:42+00:00",
+    "source_last_updated": "2026-12-08T10:22",
+    "method": "api",
+    "licence_note": "National Treasury open data; see municipaldata.treasury.gov.za for terms of use / attribution.",
+    "caveats": "amount_type=AUDA, period_length=year; FY = year the financial year ENDS (FY2025 = year to 30 Jun 2025). Specific item codes only (summing all items double counts subtotals): repairs_and_maintenance=6001+6002+6003+6004. Reported zero/negative values for must-be-positive metrics are nulled and logged. No total row in cube; total R&M = sum of 6001-6004 (ties to capital_v2 REPAIR_MNT). Most municipalities report only some cost types (typically contracted services 6003), so R&M is often understated vs the true total (median R&M/PPE ~2%); item_codes shows which components were present."
+  },
+  {
+    "dataset": "uifwexp",
+    "source_name": "Municipal Money - uifwexp cube (audited annual actuals)",
+    "url": "https://municipaldata.treasury.gov.za/api/cubes/uifwexp/aggregate",
+    "publisher": "National Treasury (Municipal Money / OpenUp)",
+    "retrieved_at": "2026-12-09T06:24:04+00:00",
+    "source_last_updated": "2026-12-08T10:22",
+    "method": "api",
+    "licence_note": "National Treasury open data; see municipaldata.treasury.gov.za for terms of use / attribution.",
+    "caveats": "amount_type=AUDA, period_length=year; FY = year the financial year ENDS (FY2025 = year to 30 Jun 2025). Specific item codes only (summing all items double counts subtotals): uifw_expenditure=unauthorised+irregular+fruitless. Reported zero/negative values for must-be-positive metrics are nulled and logged. Sum of unauthorised+irregular+fruitless/wasteful as published; null only if all three are null. No amount_type dimension."
+  },
+  {
+    "dataset": "audit_opinions",
+    "source_name": "Municipal Money - audit_opinions cube",
+    "url": "https://municipaldata.treasury.gov.za/api/cubes/audit_opinions/facts",
+    "publisher": "National Treasury (source: Auditor-General audit reports)",
+    "retrieved_at": "2026-12-09T06:22:53+00:00",
+    "source_last_updated": "2026-12-08T09:51",
+    "method": "api",
+    "licence_note": "National Treasury open data; see municipaldata.treasury.gov.za for terms of use / attribution.",
+    "caveats": "FY 2018-2025. opinion_code 'outstanding' = audit report not yet received/published at retrieval time. One opinion per (municipality, FY)."
+  },
+  {
+    "dataset": "derived_fields",
+    "source_name": "Derived fields computed in src/data/pipeline.py",
+    "url": "",
+    "publisher": "Mubesko build team",
+    "retrieved_at": "2026-12-09T06:31:07+00:00",
+    "source_last_updated": null,
+    "method": "derived",
+    "licence_note": "n/a",
+    "caveats": "households_2022 = population_2022 / avg_household_size_2022; density_per_km2 = population_2022 / area_km2; district area_km2 = sum of active member locals (derived_sum_of_locals; null if any member lacks area). Staff headcount, organogram/vacancies, network length (km) and asset-register CRC are NOT in public data; employee_related_costs is only a proxy for staffing."
+  }
+]

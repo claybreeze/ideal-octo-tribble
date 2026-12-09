@@ -1,0 +1,53 @@
+census_name,code,method
+Buffalo City,BUF,exact_normalised
+Sarah Baartman,DC10,exact_normalised
+Amathole,DC12,exact_normalised
+Chris Hani,DC13,exact_normalised
+Joe Gqabi,DC14,exact_normalised
+O.R. Tambo,DC15,exact_normalised
+Alfred Nzo,DC44,exact_normalised
+Nelson Mandela Bay,NMA,exact_normalised
+Xhariep,DC16,exact_normalised
+Lejweleputswa,DC18,exact_normalised
+Thabo Mofutsanyane,DC19,alias
+Fezile Dabi,DC20,exact_normalised
+Mangaung,MAN,exact_normalised
+Sedibeng,DC42,exact_normalised
+West Rand,DC48,exact_normalised
+Ekurhuleni,EKU,exact_normalised
+City of Johannesburg,JHB,exact_normalised
+City of Tshwane,TSH,exact_normalised
+Ugu,DC21,exact_normalised
+Umgungundlovu,DC22,exact_normalised
+Uthukela,DC23,exact_normalised
+Umzinyathi,DC24,exact_normalised
+Amajuba,DC25,exact_normalised
+Zululand,DC26,exact_normalised
+Umkhanyakude,DC27,exact_normalised
+King Cetshwayo,DC28,exact_normalised
+iLembe,DC29,exact_normalised
+Harry Gwala,DC43,exact_normalised
+eThekwini,ETH,exact_normalised
+Mopani,DC33,exact_normalised
+Vhembe,DC34,exact_normalised
+Capricorn,DC35,exact_normalised
+Waterberg,DC36,exact_normalised
+Sekhukhune,DC47,exact_normalised
+Gert Sibande,DC30,exact_normalised
+Nkangala,DC31,exact_normalised
+Ehlanzeni,DC32,exact_normalised
+Bojanala,DC37,alias
+Ngaka Modiri Molema,DC38,exact_normalised
+Dr Ruth Segomotsi Mompati,DC39,exact_normalised
+Dr Kenneth Kaunda,DC40,exact_normalised
+John Taolo Gaetsewe,DC45,exact_normalised
+Namakwa,DC6,exact_normalised
+Pixley ka Seme,DC7,exact_normalised
+ZF Mgcawu,DC8,exact_normalised
+Frances Baard,DC9,exact_normalised
+City of Cape Town,CPT,exact_normalised
+West Coast,DC1,exact_normalised
+Cape Winelands,DC2,exact_normalised
+Overberg,DC3,exact_normalised
+Garden Route,DC4,exact_normalised
+Central Karoo,DC5,exact_normalised
