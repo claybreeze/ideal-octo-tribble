@@ -15,7 +15,7 @@ export default function Flags({ meta, municipalities }) {
     <div>
       <section className="panel">
         <h2>National flags</h2>
-        <p className="muted">Peer-outlier and Treasury-norm flags across all municipalities. Outlier threshold (|robust z| ≥ 2.0) is provisional. Click a row to open the profile.</p>
+        <p className="muted">Peer-outlier and Treasury-norm flags across all municipalities. Outlier threshold (|robust z| ≥ 2.0) is provisional. Audit red flags (adverse/disclaimer opinions) are listed first; severity is in each ratio's own unit, so compare severities within a ratio. Click a row to open the profile.</p>
         <div className="filters">
           <div><label htmlFor="ff-type">Flag type</label>
             <select id="ff-type" value={f.flag_type} onChange={set('flag_type')}>
@@ -45,7 +45,7 @@ export default function Flags({ meta, municipalities }) {
             <p className="muted small" role="status">{rows.length} flag{rows.length === 1 ? '' : 's'}</p>
             <SortTable
               caption="National flags" rows={rows} rowKey={(r) => `${r.code}-${r.ratio_id}-${r.flag_type}`}
-              onRowClick={(r) => navigate(`#/profile/${r.code}`)} initialSort={{ key: 'severity', dir: 'desc' }}
+              onRowClick={(r) => navigate(`#/profile/${r.code}`)}
               columns={[
                 { key: 'name', label: 'Municipality', render: (r) => <a href={`#/profile/${r.code}`} onClick={(e) => e.stopPropagation()}>{r.name}</a> },
                 { key: 'province', label: 'Province', render: (r) => r.province || <NoData /> },
