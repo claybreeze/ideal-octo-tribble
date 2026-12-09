@@ -212,7 +212,7 @@ def test_flags_default_sorted_and_shape(client):
 
 def test_flags_filters(client):
     j = client.get("/api/flags?limit=0").json()
-    assert len(j) == 1330
+    assert len(j) == 1334  # after Circular 71 remuneration fix (incl. councillors)
     r = client.get("/api/flags?flag_type=red_flag&limit=0").json()
     assert len(r) == 13 and all(f["flag_type"] == "red_flag" and f["severity"] == 3.0 for f in r)
     r = client.get("/api/flags?ratio_id=cash_coverage_months&limit=0").json()

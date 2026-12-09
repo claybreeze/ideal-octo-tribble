@@ -10,7 +10,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Optional
 
-C71 = "MFMA Circular 71 (Financial Ratios and Norms, 2014)"
+C71 = "MFMA Circular 71 (Uniform Financial Ratios and Norms, 17 January 2014), Annexure 1"
 
 
 @dataclass(frozen=True)
@@ -75,19 +75,23 @@ SPECS = [
     _pc("employee_cost_per_household", "Employee-related cost per household (staffing proxy)",
         "employee_related_costs", "employee_related_costs / households_2022",
         "Employee costs per household", den="households_2022", unit="R per household", fam="staffing_proxy"),
-    RatioSpec("employee_cost_pct_opex", "Employee-related cost as % of operating expenditure",
-              "% of opex", "employee_related_costs / total_operating_expenditure x 100", "norm_band",
-              "staffing_proxy", "employee_related_costs", "total_operating_expenditure", 100, "pct",
-              "Employee costs as a share of operating expenditure", norm_low=25.0, norm_high=40.0,
-              norm_source=C71 + ", 'Employee related costs % of total operating expenditure' (25%-40%)"),
+    RatioSpec("employee_cost_pct_opex", "Remuneration (employees + councillors) as % of operating expenditure",
+              "% of opex", "(employee_related_costs + councillor_remuneration) / total_operating_expenditure x 100",
+              "norm_band", "staffing_proxy", "remuneration", "total_operating_expenditure", 100, "pct",
+              "Remuneration as a share of operating expenditure", norm_low=25.0, norm_high=40.0,
+              norm_source=C71 + " s2D.3, 'Remuneration (Employee Related Costs and Councillors' Remuneration) "
+                                "/ Total Operating Expenditure': 'The norm range between 25% and 40%'",
+              needs=("employee_related_costs", "councillor_remuneration")),
 
     # ---- infrastructure ----
     RatioSpec("rm_pct_ppe", "Repairs & maintenance as % of PPE carrying value", "% of PPE",
               "repairs_and_maintenance / ppe_carrying_value x 100", "higher_better", "infrastructure",
               "repairs_and_maintenance", "ppe_carrying_value", 100, "pct",
               "Repairs and maintenance as a share of PPE carrying value", norm_low=8.0, norm_high=None,
-              norm_source=C71 + ", 'Repairs and maintenance % of PPE and investment property (carrying value)' "
-                                "(norm 8%; read as a minimum, so only a shortfall counts)",
+              norm_source=C71 + " s1A.3, 'Repairs and Maintenance as a % of Property, Plant and Equipment, "
+                                "Investment Property (Carrying Value)': 'The norm is 8%'. The circular only "
+                                "treats 'a ratio below the norm' as a weakness, so only a shortfall counts. "
+                                "Provisional: public R&M is under-reported and the base excludes investment property",
               provisional=True),
     _pc("rm_per_km2", "Repairs & maintenance per km²", "repairs_and_maintenance",
         "repairs_and_maintenance / area_km2", "Repairs and maintenance per km²", den="area_km2",
@@ -114,25 +118,28 @@ SPECS = [
               "consumer_debtors_total / (property_rates + service_charges revenue) x 365", "norm_band",
               "financial_health", "consumer_debtors_total", "own_revenue", 365, "days",
               "Consumer debtor days", norm_low=None, norm_high=30.0,
-              norm_source=C71 + ", 'Net debtors days' (30 days). Provisional: Circular 71 uses debtors net "
-                                "of the impairment provision over billed revenue; public data gives gross "
-                                "debtors over rates + service charges, which overstates days",
+              norm_source=C71 + " s1B.3, 'Net Debtors Days' = ((Gross Debtors - Bad Debt Provision) / Billed "
+                                "Revenue) x 365: 'The norm is 30 Days'. Provisional: public data gives gross "
+                                "debtors (no provision deducted), which overstates days",
               provisional=True, needs=("property_rates_revenue", "service_charges_revenue")),
     RatioSpec("creditor_days", "Creditor payment days", "days",
               "trade_creditors_total / (opex - employee costs - councillor remuneration) x 365", "norm_band",
               "financial_health", "trade_creditors_total", "creditor_base", 365, "days",
               "Creditor payment days", norm_low=None, norm_high=30.0,
-              norm_source=C71 + ", 'Creditors payment period' (30 days). Provisional: the circular uses "
-                                "credit purchases; we approximate with opex less employee and councillor costs",
+              norm_source=C71 + " s2D.1, 'Creditors Payment Period (Trade Creditors)' = Trade Creditors "
+                                "Outstanding / Credit Purchases (Operating and Capital) x 365: 'The norm is 30 "
+                                "days'. Provisional: credit purchases are approximated by opex less employee and "
+                                "councillor costs (capital purchases not included)",
               provisional=True, needs=("employee_related_costs", "councillor_remuneration")),
     RatioSpec("cash_coverage_months", "Cash coverage", "months",
               "cash_and_equivalents / (total_operating_expenditure / 12)", "norm_band", "financial_health",
               "cash_and_equivalents", "total_operating_expenditure", 12, "months",
               "Cash coverage of operating costs", norm_low=1.0, norm_high=None,
-              norm_source=C71 + ", 'Cash / cost coverage ratio (excl. unspent conditional grants)' "
-                                "(1-3 months; read as a minimum of 1 month, so holding more than 3 months "
-                                "is not penalised). Provisional: public data cannot exclude unspent grants "
-                                "or non-cash expenses",
+              norm_source=C71 + " s1C.1, 'Cash/Cost Coverage Ratio (Excluding Unspent Conditional Grants)': "
+                                "'The norm range between 1 month to 3 months'. Applied as a minimum of 1 month: "
+                                "the circular names only 'a ratio below the norm' as a risk and says more cash "
+                                "means lower risk. Provisional: public data cannot exclude unspent grants, "
+                                "overdraft or non-cash expenses",
               provisional=True),
     RatioSpec("uifw_pct_opex", "UIFW expenditure as % of operating expenditure", "% of opex",
               "uifw_expenditure / total_operating_expenditure x 100", "lower_better", "financial_health",

@@ -35,18 +35,18 @@ Direction: `higher_better`, `lower_better`, `norm_band` (Treasury band) or `cont
 | revenue_per_capita | total operating revenue / population | R per resident | context | none |
 | councillor_cost_per_capita | councillor remuneration / population | R per resident | context | none |
 | employee_cost_per_capita / _per_household | employee-related costs / population (households) | R | context | none. **Staffing proxy**: no public headcount exists |
-| employee_cost_pct_opex | employee-related costs / total operating expenditure × 100 | % | norm_band | 25%–40%, MFMA Circular 71 |
-| rm_pct_ppe | repairs and maintenance / PPE carrying value × 100 | % | higher_better | 8%, Circular 71 (read as a minimum, so only a shortfall is a gap). Provisional: circular base includes investment property |
+| employee_cost_pct_opex | (employee-related costs + councillor remuneration) / total operating expenditure × 100 | % | norm_band | 25%–40%, Circular 71 §2D.3 "Remuneration (Employee Related Costs and Councillors' Remuneration)". Matches the circular's formula |
+| rm_pct_ppe | repairs and maintenance / PPE carrying value × 100 | % | higher_better | 8%, Circular 71 §1A.3 (the circular only names "a ratio below the norm" as a weakness, so only a shortfall is a gap). Provisional: circular base includes investment property, and public R&M is under-reported |
 | rm_per_km2, capex_per_capita, capex_per_km2, ppe_per_capita | as named | R | context | none |
 | own_revenue_share | (property rates + service charges) / total operating revenue × 100 | % | higher_better | none |
 | grant_dependency | transfers and subsidies / total operating revenue × 100 | % | context | none |
-| debtor_days | consumer debtors (gross) / (property rates + service charges) × 365 | days | norm_band | ≤30 days, Circular 71 "Net debtors days". Provisional: circular nets off the impairment provision, we use gross, so days are overstated |
-| creditor_days | trade creditors / (opex − employee costs − councillor remuneration) × 365 | days | norm_band | ≤30 days, Circular 71 "Creditors payment period". Provisional: wording and the credit-purchases base should be confirmed against the circular text |
-| cash_coverage_months | cash and equivalents / (total operating expenditure / 12) | months | norm_band | 1–3 months, Circular 71 "Cash / cost coverage" — applied as a minimum of 1 month only: holding more than 3 months is not penalised (penalising strong liquidity would be stricter than the norm's intent). Provisional: cannot exclude unspent conditional grants or non-cash costs |
-| uifw_pct_opex | UIFW expenditure / total operating expenditure × 100 | % | lower_better | none statutory. Peer comparison only — no fixed red-flag line (see note below) |
+| debtor_days | consumer debtors (gross) / (property rates + service charges) × 365 | days | norm_band | ≤30 days, Circular 71 §1B.3 "Net Debtors Days" = ((gross debtors − bad debt provision) / billed revenue) × 365. Provisional: we use gross debtors (no provision deducted), so days are overstated |
+| creditor_days | trade creditors / (opex − employee costs − councillor remuneration) × 365 | days | norm_band | ≤30 days, Circular 71 §2D.1 "Creditors Payment Period (Trade Creditors)" = trade creditors / credit purchases (operating and capital) × 365. Provisional: credit purchases are approximated by opex less remuneration; capital purchases are not included |
+| cash_coverage_months | cash and equivalents / (total operating expenditure / 12) | months | norm_band | 1–3 months, Circular 71 §1C.1 "Cash/Cost Coverage Ratio (Excluding Unspent Conditional Grants)" — applied as a minimum of 1 month only: the circular names only "a ratio below the norm" as a risk and says more cash reserves mean lower risk, so holding more than 3 months is not penalised. Provisional: cannot exclude unspent conditional grants or non-cash costs |
+| uifw_pct_opex | UIFW expenditure / total operating expenditure × 100 | % | lower_better | Circular 71 §2D.2 sets a norm of 0% ("the net amount after condonement should be used"). Not applied in Phase 0: peer comparison only, no fixed line (see note below) |
 | pct_piped_water, pct_flush_toilet, pct_refuse_weekly, pct_electricity | Stats SA Census 2022 | % | context | none |
 
-Norms are never made stricter than the circular: one-sided norms (≤30 days, ≥8%) only count the side the circular names. The Circular 71 wording of the employee-cost, debtor-days and creditor-days norms should be confirmed against the original document before external publication (only the 8% and 1–3 months norms could be corroborated from a secondary source during the build).
+Norms are never made stricter than the circular: one-sided norms (≤30 days, ≥8%) only count the side the circular names. All five norms were checked on 2026-12-09 against the circular itself (MFMA Circular No. 71, 17 January 2014, and its Annexure 1, from the Treasury MFMA Circulars page). The values match. One formula was corrected as a result: the remuneration ratio now includes councillor remuneration, as the circular specifies.
 
 ## 4. Scoring (all continuous)
 

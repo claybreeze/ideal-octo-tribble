@@ -60,6 +60,7 @@ Values were re-fetched directly (not through the pipeline): the Stats SA PDF, li
 | O4 | Peer-basis wording read "density lower density than…" | **Fixed** (`src/model/peers.py`) |
 | O5 | Profile said "Outside norm by 2.6%" where percentage points were meant | **Fixed** (`src/components/Profile.jsx`) |
 | O6 | Missing `/assets/*` files returned the app page instead of 404 | **Fixed** (`src/api/main.py`) |
+| O10 | Circular 71 check: the remuneration ratio used employee costs only, but the circular's formula is employee-related costs **plus councillors' remuneration** | **Fixed** (`src/model/benchmark.py`, `ratio_specs.py`). Flags overall 1,330 → 1,334; Bergrivier 28.3% → 29.5% (inside the 25–40% norm) |
 | — | Model dropped all UIFW values (found in live review) | **Fixed** before QA |
 | — | Cash coverage above 3 months was flagged as a breach | **Fixed** before QA (norm applied as a minimum of 1 month) |
 | — | Fixed 1% UIFW red flag flagged 216 of 257 municipalities | **Removed** before QA; UIFW is peer-relative only until the Treasury basis is confirmed |
@@ -72,5 +73,5 @@ Values were re-fetched directly (not through the pipeline): the Stats SA PDF, li
 
 - No public headcount, organogram, network length or asset-register data. Employee cost is a **staffing proxy**.
 - Census 2022 population is the denominator for FY2025 spend.
-- The Circular 71 norms (25–40% employee cost, 8% R&M, 30-day debtors/creditors, 1-month cash minimum) have **not yet been checked against the circular itself**. Only 8% and 1–3 months were corroborated, and only from a secondary source.
+- The Circular 71 norms were checked against the circular itself on 2026-12-09, and all five values match. The remuneration formula was corrected to include councillor pay (see O10).
 - No back-testing against outcomes (audit results, financial distress) yet.

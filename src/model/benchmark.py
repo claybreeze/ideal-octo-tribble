@@ -99,6 +99,8 @@ def _wide(muni_a: pd.DataFrame, financials: pd.DataFrame, year: int) -> pd.DataF
         "pct_piped_water_2022", "pct_flush_toilet_2022", "pct_refuse_weekly_2022", "pct_electricity_2022"}]].join(
         w[FIN_METRICS], how="left")
     w["own_revenue"] = w["property_rates_revenue"] + w["service_charges_revenue"]
+    # Circular 71 "Remuneration" = employee-related costs + councillors' remuneration
+    w["remuneration"] = w["employee_related_costs"] + w["councillor_remuneration"]
     w["creditor_base"] = (w["total_operating_expenditure"] - w["employee_related_costs"]
                           - w["councillor_remuneration"])
     return w
